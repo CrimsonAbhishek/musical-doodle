@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#161210">
-<title>BUFFERING… — Contemporary Indian Vernacular Music & Playlist Archive (2008–2018)</title>
-<meta name="description" content="An archival Indian vernacular collage time capsule supporting multi-playlist switching and 100% full-length song playback via official audio engines.">
+<title>BUFFERING… — Contemporary Indian Vernacular Music & Multi-Playlist Archive (2008–2018)</title>
+<meta name="description" content="An archival Indian vernacular collage time capsule supporting multi-playlist switching and full-length song playback engine.">
 
 <!-- Authentic Vernacular Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,7 +37,6 @@ html, body {
   transition: background 0.8s ease;
 }
 
-/* App Viewport & Print Texture Overlay */
 #app {
   position: fixed;
   inset: 0;
@@ -48,7 +47,6 @@ html, body {
   background: var(--bg-color);
 }
 
-/* Tactile Paper Texture & Halftone Dots Overlay */
 .print-texture {
   position: absolute;
   inset: 0;
@@ -79,7 +77,6 @@ html, body {
   100% { transform: translate(1%,-1%); }
 }
 
-/* Top Header & Vernacular HUD */
 header.hud-top {
   position: absolute;
   top: 18px;
@@ -100,12 +97,12 @@ header.hud-top {
   border: 3px solid var(--ink-color);
   box-shadow: 6px 6px 0 var(--ink-color);
   transform: rotate(-1deg);
-  max-width: 460px;
+  max-width: 440px;
 }
 .brand-block h1 {
   margin: 0;
   font-family: var(--font-devanagari);
-  font-size: clamp(22px, 3vw, 40px);
+  font-size: clamp(22px, 3vw, 38px);
   line-height: 0.9;
   letter-spacing: -0.02em;
   color: var(--accent-color);
@@ -145,7 +142,6 @@ header.hud-top {
   background: var(--accent-color);
   color: #fff;
 }
-.vernacular-btn:focus-visible { outline: 3px solid var(--accent-color); }
 
 .playlist-select, .track-select {
   background: var(--paper-color);
@@ -160,7 +156,6 @@ header.hud-top {
   max-width: 220px;
 }
 
-/* Full Song Mode Toggle Badge */
 .full-song-badge {
   background: var(--accent-color);
   color: #fff;
@@ -169,12 +164,8 @@ header.hud-top {
   font: 900 10px var(--font-mono);
   padding: 4px 8px;
   border-radius: 4px;
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
 }
 
-/* MAIN COLLAGE STAGE CANVAS */
 #stage {
   position: absolute;
   inset: 0;
@@ -184,7 +175,6 @@ header.hud-top {
   padding: 80px 20px 110px;
 }
 
-/* Visual Family Container */
 .collage-container {
   width: min(840px, 94vw);
   height: min(580px, 72vh);
@@ -200,7 +190,6 @@ header.hud-top {
   padding: 24px;
 }
 
-/* FAMILY A: DESI TYPOGRAPHY POSTER (NON-CHALANT VIBE) */
 .family-typo-poster {
   background: var(--paper-color);
   border-color: var(--ink-color);
@@ -227,7 +216,6 @@ header.hud-top {
   transform: rotate(1deg);
 }
 
-/* FAMILY B: ARCHIVAL BOLLYWOOD PHOTOGRAPHY (SHOBANA / NAGAVALLI VIBE) */
 .family-archival-photo {
   background: #000;
   color: #fff;
@@ -269,7 +257,6 @@ header.hud-top {
   color: #fff;
 }
 
-/* FAMILY C: DESI POP-COLLAGE (DIET COKE VIBE) */
 .family-pop-collage {
   background: radial-gradient(circle, #f4ecd8 0%, #d8c6a0 100%);
   border: 4px dashed var(--ink-color);
@@ -281,7 +268,6 @@ header.hud-top {
   text-shadow: 4px 4px 0 var(--ink-color);
 }
 
-/* FAMILY D: DOMESTIC INDIAN POSTER ("DIL THANDA RAKH" VIBE) */
 .family-domestic-poster {
   background: var(--paper-color);
   border: 12px solid #5c201a;
@@ -307,7 +293,6 @@ header.hud-top {
   border-left: 4px solid var(--accent-color);
 }
 
-/* OVERLAPPING SURREAL COLLAGE OBJECTS */
 .collage-objects {
   position: absolute;
   inset: 0;
@@ -335,7 +320,6 @@ header.hud-top {
 .obj-top-right { right: 5%; top: 6%; transform: rotate(4deg); }
 .obj-center-right { right: 8%; top: 40%; transform: rotate(-6deg); }
 
-/* Surreal Central Fan / Visual Object */
 .surreal-fan {
   position: absolute;
   left: 50%;
@@ -362,7 +346,6 @@ header.hud-top {
 .playing .fan-blades { animation-play-state: running; }
 @keyframes spinFan { to { transform: rotate(360deg); } }
 
-/* RETRO WINDOWS (MEMORY, CHAT, DOWNLOADS) */
 .vernacular-window {
   position: absolute;
   z-index: 50;
@@ -400,7 +383,6 @@ header.hud-top {
 .chat-form input { flex: 1; padding: 6px 8px; border: 2px solid var(--ink-color); font: 11px var(--font-mono); background: #fff; }
 .chat-form button { background: var(--ink-color); color: var(--paper-color); border: 0; padding: 6px 12px; font: 700 11px var(--font-mono); cursor: pointer; }
 
-/* BOTTOM PLAYER BAR */
 #player {
   position: absolute;
   bottom: 16px;
@@ -467,7 +449,6 @@ header.hud-top {
   margin-left: 8px;
 }
 
-/* START MENU */
 #startMenu {
   position: absolute;
   left: 20px;
@@ -493,7 +474,6 @@ header.hud-top {
 }
 .start-btn-item:hover { background: var(--accent-color); color: #fff; }
 
-/* DIARY NOTEBOOK DIALOG */
 #notebookModal {
   position: absolute;
   inset: 40px;
@@ -516,17 +496,6 @@ header.hud-top {
   padding: 8px 14px;
   font: 700 12px var(--font-mono);
   cursor: pointer;
-}
-
-/* Hidden YouTube Audio Player Container for Full Song Playback */
-#youtubeAudioContainer {
-  position: absolute;
-  left: -9999px;
-  top: -9999px;
-  width: 1px;
-  height: 1px;
-  opacity: 0;
-  pointer-events: none;
 }
 
 #toast {
@@ -561,11 +530,6 @@ header.hud-top {
 <div id="app">
   <div class="print-texture"></div>
   <div class="paper-grain"></div>
-
-  <!-- Hidden Container for YouTube Full Audio Engine -->
-  <div id="youtubeAudioContainer">
-    <div id="ytPlayer"></div>
-  </div>
 
   <!-- Top Vernacular HUD -->
   <header class="hud-top">
@@ -658,7 +622,6 @@ header.hud-top {
 
   <div id="toast"></div>
 
-  <!-- Secondary HTML5 Audio Engine for Preview Fallback -->
   <audio id="audioEngine" crossorigin="anonymous" preload="none"></audio>
 
   <!-- Bottom Player Bar -->
@@ -684,17 +647,14 @@ header.hud-top {
   </footer>
 </div>
 
-<!-- Load YouTube IFrame Player API for 100% Full-Length Songs -->
-<script src="https://www.youtube.com/iframe_api"></script>
-
 <script>
 /*
   BUFFERING… Multi-Playlist & Full-Length Song Audio Engine
-  Included Playlists:
+  Playlists Included:
   1. 2014-2019 Memories by Abhishek (23 Tracks)
   2. 2008-2014 Early Desi Internet & Bluetooth Mix (12 Tracks)
   3. Bollywood Monsoon & College Memories (10 Tracks)
-  4. Indie & YouTube Discoveries (10 Tracks)
+  4. Indie & Early YouTube Discoveries (10 Tracks)
   5. Late Night Hostel & Cyber Café CS 1.6 Mix (10 Tracks)
   6. 2010s Romantic & Heartbreak Melodies (10 Tracks)
 */
@@ -702,52 +662,63 @@ header.hud-top {
 const PLAYLISTS = [
   {
     id: "playlist-01",
-    title: "2014-2019 Memories (Abhishek)",
+    title: "1. 2014-2019 Memories (Abhishek)",
     spotifyUrl: "https://open.spotify.com/playlist/4TYZ5JtZBk9oRqxqzRYx0V",
     tracks: [
-      { num: "01", title: "Muskurane", artist: "Jeet Gannguli, Arijit Singh", album: "Citylights (2014)", durSec: 334, ytId: "x_-bH1Z2aL0", preview: "https://p.scdn.co/mp3-preview/75529a810276ed871f297e01e6315dad9d6320ff", spotify: "https://open.spotify.com/track/6fW78cd0p3ZDUzoqvx2Xqe", search: "Muskurane Romantic Arijit Singh Citylights", family: "family-domestic-poster", year: "2014", devanagari: "दिल THANDA RAKH", english: "NET CHAL RAHA HAI?", dictDef: "[Vernacular Memory: 2014 Hostel Late-Night • Orkut scrap check kar na mera]", palette: { bg: "#161210", paper: "#e6dccb", accent: "#d94e2b", ink: "#1a1614" }, objects: [{ text: "fan Table Fan & Incense", pos: "obj-top-left" }, { text: "☕ Kulhad Chai Cup", pos: "obj-top-right" }, { text: "📄 SongsPK_320kbps.mp3", pos: "obj-center-right" }], kicker: "2014 • HOSTEL ROOM LATE-NIGHT", memory: "The hostel light was off. Laptop screen tilted at 45° so warden wouldn't notice. 'Muskurane' played on Winamp.", quote: "“bhai ye wala song WhatsApp pe send kar na.”", chat: [["Friend", "laptop chal raha hai?"], ["You", "haan, Muskurane sun raha hoon"], ["Friend", "MP3 download link bhej na"]], files: [["Muskurane_Arijit_320kbps.mp3", "DONE"], ["Citylights_All_Songs.zip", "18.4 MB"]] },
-      { num: "02", title: "Suno Na Sangemarmar", artist: "Arijit Singh", album: "Youngistaan (2014)", durSec: 201, ytId: "1w3F4qU3f8E", preview: "https://p.scdn.co/mp3-preview/66f6205852395fee1a7d0f9c7c01675118507831", spotify: "https://open.spotify.com/track/2ESscisnKdryn50fPeHd7O", search: "Suno Na Sangemarmar Arijit Singh Youngistaan", family: "family-typo-poster", year: "2014", devanagari: "सूनो ना संगमर्मर", english: "STATUS: IN LOVE <3", dictDef: "[Vernacular Memory: 2014 Moonlit Terrace • Facebook status update era]", palette: { bg: "#0f1a24", paper: "#f4f1ea", accent: "#2b82c5", ink: "#0b1218" }, objects: [{ text: "📱 Nokia 5800 Express", pos: "obj-top-left" }, { text: "💬 FB_Cover_Photo.jpg", pos: "obj-top-right" }, { text: "🌙 Moonlit Railings", pos: "obj-center-right" }], kicker: "2014 • MOONLIT MARBLE TERRACE", memory: "Standing near terrace railing with cool breeze in summer. You set this line as your Facebook status update.", quote: "“Status: Suno na sangemarmar ki yeh minarein… <3”", chat: [["Them", "nice status"], ["You", "thanks :)"], ["Them", "which song?"]], files: [["Suno_Na_Sangemarmar.mp3", "DONE"], ["FB_Cover_Photo_New.jpg", "840 KB"]] },
-      { num: "03", title: "Hamari Adhuri Kahani", artist: "Jeet Gannguli, Arijit Singh", album: "Hamari Adhuri Kahani (2015)", durSec: 398, ytId: "g5qU7d1Vp8M", preview: "https://p.scdn.co/mp3-preview/f45952a1fdd947b7a5caa44ab10ba7d612478413", spotify: "https://open.spotify.com/track/3HiobOOpSpMsi95WBKPBYk", search: "Hamari Adhuri Kahani Title Track Arijit Singh", family: "family-archival-photo", year: "2015", devanagari: "अधूरी कहानी", english: "AGAR TUM SAATH HO", dictDef: "[Vernacular Memory: 2015 Monsoon Bus Journey • Rain drops racing down window glass]", palette: { bg: "#1f151b", paper: "#e8d8e0", accent: "#c93b68", ink: "#140a10" }, objects: [{ text: "🎧 Shared Earphones", pos: "obj-top-left" }, { text: "🚌 Bus_Ticket_15June.pdf", pos: "obj-top-right" }, { text: "🌧️ Rain Streaked Window", pos: "obj-center-right" }], kicker: "2015 • MONSOON BUS JOURNEY", memory: "Rain drops racing down blue-tinted bus window on the way back from coaching class.", quote: "“don't skip this track. listen to the chorus.”", chat: [["You", "reached home?"], ["Friend", "just got off bus"], ["You", "that song was so deep"]], files: [["Hamari_Adhuri_Kahani.mp3", "DONE"], ["Coaching_Physics_Notes.pdf", "4.2 MB"]] },
-      { num: "04", title: "Bekhayali", artist: "Sachet Tandon", album: "Kabir Singh (2019)", durSec: 371, ytId: "VOLKJJvfAbg", preview: "https://p.scdn.co/mp3-preview/bd81daa82f9ef99a27aa6be34325623f8ec8ccb4", spotify: "https://open.spotify.com/track/1feANd8EfcDP5UqSvbheM3", search: "Bekhayali Kabir Singh Sachet Tandon", family: "family-pop-collage", year: "2019", devanagari: "बेख़याली में भी", english: "FULL BASS AUX ERA", dictDef: "[Vernacular Memory: 2019 Rooftop AUX Session • WhatsApp status video viral wave]", palette: { bg: "#2b0a0a", paper: "#fce8e8", accent: "#e62e2e", ink: "#1a0404" }, objects: [{ text: "🔊 Portable AUX Speaker", pos: "obj-top-left" }, { text: "📱 WhatsApp_Status.mp4", pos: "obj-top-right" }, { text: "🔥 Royal Enfield Key", pos: "obj-center-right" }], kicker: "2019 • CRIMSON ROOFTOP AUX ERA", memory: "Playing it on full volume with AUX cable in a room full of friends.", quote: "“Bekhayali mein bhi tera hi khayal aaye…”", chat: [["Friend", "bhai full volume kar!"], ["You", "neighbors will complain"], ["Friend", "bass badha de bas!"]], files: [["Bekhayali_Original_320k.mp3", "DONE"], ["WhatsApp_Video_Bekhayali.mp4", "12.1 MB"]] },
-      { num: "05", title: "Phir Bhi Tumko Chaahunga", artist: "Mithoon, Arijit Singh", album: "Half Girlfriend (2017)", durSec: 351, ytId: "2493393", preview: "https://p.scdn.co/mp3-preview/646b1af04284642727688e34458473670449ea66", spotify: "https://open.spotify.com/track/3oNVqllTnz7bHrY3f0nICg", search: "Phir Bhi Tumko Chaahunga Arijit Singh Half Girlfriend", family: "family-domestic-poster", year: "2017", devanagari: "फिर भी चाहूंगा", english: "JIO 4G STREAMING", dictDef: "[Vernacular Memory: 2017 Jio 4G Launch • YouTube streaming without buffering]", palette: { bg: "#1a162b", paper: "#ece8f8", accent: "#8b5cf6", ink: "#0e0a1c" }, objects: [{ text: "💳 Jio 4G Sim Card", pos: "obj-top-left" }, { text: "🍟 Canteen_Bill.jpg", pos: "obj-top-right" }, { text: "🎧 White Earbuds", pos: "obj-center-right" }], kicker: "2017 • JIO 4G REVOLUTION ERA", memory: "4G Jio sim cards just launched. Suddenly everyone was streaming songs live on YouTube.", quote: "“Jio Ka speed fast hai aaj, stream hone laga!”", chat: [["Friend", "Jio sim mila kya?"], ["You", "line mein 2 ghante laga tha bhai!"], ["Friend", "ab YouTube HD chala bina buffer ke 😂"]], files: [["Phir_Bhi_Tumko_Chaahunga.mp3", "DONE"], ["Jio_Welcome_Offer.png", "220 KB"]] },
-      { num: "06", title: "Bol Do Na Zara", artist: "Armaan Malik", album: "Azhar (2016)", durSec: 292, ytId: "9kP4nN6f8y8", preview: "https://p.scdn.co/mp3-preview/b6ac25635bdfe37330cc5717c53d64bdf69bd46f", spotify: "https://open.spotify.com/track/6eO9LvEiMqh1CAsa6y3wXP", search: "Bol Do Na Zara Armaan Malik Azhar", family: "family-pop-collage", year: "2016", devanagari: "बोल दो ना ज़रा", english: "CLASSROOM BACKBENCH", dictDef: "[Vernacular Memory: 2016 Afternoon Lecture • Earphone under hoodie]", palette: { bg: "#211a12", paper: "#f8f0e4", accent: "#d97706", ink: "#120d08" }, objects: [{ text: "✏️ Rough Sketchbook", pos: "obj-top-left" }, { text: "📒 Lecture_Notes.pdf", pos: "obj-top-right" }, { text: "🖋️ Reynolds Gel Pen", pos: "obj-center-right" }], kicker: "2016 • CLASSROOM BACKBENCH", memory: "Hiding one side of earphone under hoodie during boring afternoon lecture.", quote: "“bol do na zara... dil mein jo hai chhipa.”", chat: [["You", "right earbud side tera"], ["Friend", "volume level 4 pe rakh, ma'am dekh legi"]], files: [["Bol_Do_Na_Zara.mp3", "DONE"], ["Lecture_Notes_Unit3.pdf", "3.1 MB"]] },
-      { num: "07", title: "Agar Tum Saath Ho", artist: "Alka Yagnik, Arijit Singh", album: "Tamasha (2015)", durSec: 341, ytId: "sK7riqg2mr4", preview: "https://p.scdn.co/mp3-preview/337567e59bd647a7294a8c0afefa9ccf3e8a6d27", spotify: "https://open.spotify.com/track/3hkC9EHFZNQPXrtl8WPHnX", search: "Agar Tum Saath Ho Alka Yagnik Arijit Singh Tamasha", family: "family-domestic-poster", year: "2015", devanagari: "अगर तुम साथ हो", english: "TEA STALL RADIO", dictDef: "[Vernacular Memory: 2015 Monsoon Tea Stall • Steaming kulhad chai & rain tarpaulin]", palette: { bg: "#102120", paper: "#e4f4f2", accent: "#0d9488", ink: "#081211" }, objects: [{ text: "☕ Kulhad Chai Cup", pos: "obj-top-left" }, { text: "🌧️ Rainy_Chai.jpg", pos: "obj-top-right" }, { text: "📻 Old Shop Radio", pos: "obj-center-right" }], kicker: "2015 • ROADSIDE TEA STALL", memory: "Rainy evening at tea stall after coaching class. Steaming kulhad chai in hand.", quote: "“behti rehti hai nahar... rehne do.”", chat: [["Friend", "chai pine chale?"], ["You", "coaching khatam karke aata hoon"], ["Friend", "barish ho rahi hai zabardast"]], files: [["Agar_Tum_Saath_Ho.mp3", "DONE"], ["Rainy_Evening_Chai.jpg", "1.2 MB"]] },
-      { num: "08", title: "Lo Maan Liya", artist: "Arijit Singh", album: "Raaz Reboot (2016)", durSec: 300, ytId: "B7_8N6bH11Y", preview: "https://p.scdn.co/mp3-preview/d6e2c5dfb42e40d8145459657cb68e36cb95e83b", spotify: "https://open.spotify.com/track/2wJ9d1Gfj8OqcznPAroqvh", search: "Lo Maan Liya Arijit Singh Raaz Reboot", family: "family-typo-poster", year: "2016", devanagari: "लो मान लिया", english: "MIDNIGHT DUMP", dictDef: "[Vernacular Memory: 2016 Winter Midnight • Quilt & dark mode laptop glow]", palette: { bg: "#10121c", paper: "#eae6f8", accent: "#6d28d9", ink: "#0a0a12" }, objects: [{ text: "🕯️ Desk Lamp & Pen", pos: "obj-top-left" }, { text: "📄 Assignment.docx", pos: "obj-top-right" }], kicker: "2016 • WINTER MIDNIGHT DESK", memory: "Late night in winter room under heavy quilt. Staring at laptop screen light.", quote: "“Lo maan liya humne... hai pyar nahi tumko.”", chat: [["You", "so gaye?"], ["Friend", "nahi, assignments complete kar raha hoon"]], files: [["Lo_Maan_Liya_Arijit.mp3", "DONE"], ["Assignment_Submission.docx", "64 KB"]] },
-      { num: "09", title: "Main Rahoon Ya Na Rahoon", artist: "Armaan Malik", album: "Single (2015)", durSec: 309, ytId: "DGYgEd9M08w", preview: "https://p.scdn.co/mp3-preview/94089142acb23fa52c72dcd9a88bd7892f14249d", spotify: "https://open.spotify.com/track/6f3ANRNQ8nCiPZ6VqXqq93", search: "Main Rahoon Ya Na Rahoon Armaan Malik", family: "family-pop-collage", year: "2015", devanagari: "मैं रहूं या ना रहूं", english: "SUNSET RAILWAY", dictDef: "[Vernacular Memory: 2015 Sunset Train Window • WhatsApp YouTube video links]", palette: { bg: "#281912", paper: "#f8eee8", accent: "#ea580c", ink: "#120a06" }, objects: [{ text: "🎫 Railway Ticket Stub", pos: "obj-top-left" }, { text: "🔗 YouTube_Link.url", pos: "obj-top-right" }], kicker: "2015 • SUNSET RAILWAY WINDOW", memory: "Music videos were shared directly across early WhatsApp groups on train journeys.", quote: "“Main rahoon ya na rahoon... tum me kahin baaki rahoonga.”", chat: [["Friend", "YouTube link check kar"], ["You", "kon sa video?"], ["Friend", "Armaan Malik new single"]], files: [["Main_Rahoon_Ya_Na_Rahoon.mp3", "DONE"], ["YouTube_Link_Shared.url", "1 KB"]] },
-      { num: "10", title: "Jeena Jeena", artist: "Atif Aslam", album: "Badlapur (2015)", durSec: 228, ytId: "vB6B1n0y58Q", preview: "https://p.scdn.co/mp3-preview/83ff15debc89b5f652f0e2fd01fb2830957a055c", spotify: "https://open.spotify.com/track/5lKE040hUfDAKOR8HLG92p", search: "Jeena Jeena Atif Aslam Badlapur", family: "family-archival-photo", year: "2015", devanagari: "जीना जीना", english: "AUTO RICKSHAW NIGHT", dictDef: "[Vernacular Memory: 2015 Auto Rickshaw Night • Atif Aslam ringtone era]", palette: { bg: "#211912", paper: "#f8f2e8", accent: "#b45309", ink: "#100a06" }, objects: [{ text: "💾 SanDisk 2GB SD Card", pos: "obj-top-left" }, { text: "🔔 Atif_Ringtone.mp3", pos: "obj-top-right" }], kicker: "2015 • AUTO-RICKSHAW NIGHT DRIVE", memory: "Atif Aslam's voice echoed through every college hostel corridor and autorickshaw.", quote: "“Dehliz pe mere dil ki jo rakhe hain tune kadam…”", chat: [["Friend", "Atif Aslam is legend bro"], ["You", "true! Jeena Jeena is top tier"]], files: [["Jeena_Jeena_Atif.mp3", "DONE"], ["Atif_Ringtone.mp3", "450 KB"]] }
+      { num: "01", title: "Muskurane", artist: "Jeet Gannguli, Arijit Singh", album: "Citylights (2014)", durSec: 334, preview: "https://p.scdn.co/mp3-preview/75529a810276ed871f297e01e6315dad9d6320ff", spotify: "https://open.spotify.com/track/6fW78cd0p3ZDUzoqvx2Xqe", search: "Muskurane Romantic Arijit Singh Citylights", family: "family-domestic-poster", year: "2014", devanagari: "दिल THANDA RAKH", english: "NET CHAL RAHA HAI?", dictDef: "[Vernacular Memory: 2014 Hostel Late-Night • Orkut scrap check kar na mera]", palette: { bg: "#161210", paper: "#e6dccb", accent: "#d94e2b", ink: "#1a1614" }, objects: [{ text: "fan Table Fan & Incense", pos: "obj-top-left" }, { text: "☕ Kulhad Chai Cup", pos: "obj-top-right" }, { text: "📄 SongsPK_320kbps.mp3", pos: "obj-center-right" }], kicker: "2014 • HOSTEL ROOM LATE-NIGHT", memory: "The hostel light was off. Laptop screen tilted at 45° so warden wouldn't notice. 'Muskurane' played on Winamp.", quote: "“bhai ye wala song WhatsApp pe send kar na.”", chat: [["Friend", "laptop chal raha hai?"], ["You", "haan, Muskurane sun raha hoon"], ["Friend", "MP3 download link bhej na"]], files: [["Muskurane_Arijit_320kbps.mp3", "DONE"], ["Citylights_All_Songs.zip", "18.4 MB"]] },
+      { num: "02", title: "Suno Na Sangemarmar", artist: "Arijit Singh", album: "Youngistaan (2014)", durSec: 201, preview: "https://p.scdn.co/mp3-preview/66f6205852395fee1a7d0f9c7c01675118507831", spotify: "https://open.spotify.com/track/2ESscisnKdryn50fPeHd7O", search: "Suno Na Sangemarmar Arijit Singh Youngistaan", family: "family-typo-poster", year: "2014", devanagari: "सूनो ना संगमर्मर", english: "STATUS: IN LOVE <3", dictDef: "[Vernacular Memory: 2014 Moonlit Terrace • Facebook status update era]", palette: { bg: "#0f1a24", paper: "#f4f1ea", accent: "#2b82c5", ink: "#0b1218" }, objects: [{ text: "📱 Nokia 5800 Express", pos: "obj-top-left" }, { text: "💬 FB_Cover_Photo.jpg", pos: "obj-top-right" }, { text: "🌙 Moonlit Railings", pos: "obj-center-right" }], kicker: "2014 • MOONLIT MARBLE TERRACE", memory: "Standing near terrace railing with cool breeze in summer. You set this line as your Facebook status update.", quote: "“Status: Suno na sangemarmar ki yeh minarein… <3”", chat: [["Them", "nice status"], ["You", "thanks :)"], ["Them", "which song?"]], files: [["Suno_Na_Sangemarmar.mp3", "DONE"], ["FB_Cover_Photo_New.jpg", "840 KB"]] },
+      { num: "03", title: "Hamari Adhuri Kahani", artist: "Jeet Gannguli, Arijit Singh", album: "Hamari Adhuri Kahani (2015)", durSec: 398, preview: "https://p.scdn.co/mp3-preview/f45952a1fdd947b7a5caa44ab10ba7d612478413", spotify: "https://open.spotify.com/track/3HiobOOpSpMsi95WBKPBYk", search: "Hamari Adhuri Kahani Title Track Arijit Singh", family: "family-archival-photo", year: "2015", devanagari: "अधूरी कहानी", english: "AGAR TUM SAATH HO", dictDef: "[Vernacular Memory: 2015 Monsoon Bus Journey • Rain drops racing down window glass]", palette: { bg: "#1f151b", paper: "#e8d8e0", accent: "#c93b68", ink: "#140a10" }, objects: [{ text: "🎧 Shared Earphones", pos: "obj-top-left" }, { text: "🚌 Bus_Ticket_15June.pdf", pos: "obj-top-right" }, { text: "🌧️ Rain Streaked Window", pos: "obj-center-right" }], kicker: "2015 • MONSOON BUS JOURNEY", memory: "Rain drops racing down blue-tinted bus window on the way back from coaching class.", quote: "“don't skip this track. listen to the chorus.”", chat: [["You", "reached home?"], ["Friend", "just got off bus"], ["You", "that song was so deep"]], files: [["Hamari_Adhuri_Kahani.mp3", "DONE"], ["Coaching_Physics_Notes.pdf", "4.2 MB"]] },
+      { num: "04", title: "Bekhayali", artist: "Sachet Tandon", album: "Kabir Singh (2019)", durSec: 371, preview: "https://p.scdn.co/mp3-preview/bd81daa82f9ef99a27aa6be34325623f8ec8ccb4", spotify: "https://open.spotify.com/track/1feANd8EfcDP5UqSvbheM3", search: "Bekhayali Kabir Singh Sachet Tandon", family: "family-pop-collage", year: "2019", devanagari: "बेख़याली में भी", english: "FULL BASS AUX ERA", dictDef: "[Vernacular Memory: 2019 Rooftop AUX Session • WhatsApp status video viral wave]", palette: { bg: "#2b0a0a", paper: "#fce8e8", accent: "#e62e2e", ink: "#1a0404" }, objects: [{ text: "🔊 Portable AUX Speaker", pos: "obj-top-left" }, { text: "📱 WhatsApp_Status.mp4", pos: "obj-top-right" }, { text: "🔥 Royal Enfield Key", pos: "obj-center-right" }], kicker: "2019 • CRIMSON ROOFTOP AUX ERA", memory: "Playing it on full volume with AUX cable in a room full of friends.", quote: "“Bekhayali mein bhi tera hi khayal aaye…”", chat: [["Friend", "bhai full volume kar!"], ["You", "neighbors will complain"], ["Friend", "bass badha de bas!"]], files: [["Bekhayali_Original_320k.mp3", "DONE"], ["WhatsApp_Video_Bekhayali.mp4", "12.1 MB"]] },
+      { num: "05", title: "Phir Bhi Tumko Chaahunga", artist: "Mithoon, Arijit Singh", album: "Half Girlfriend (2017)", durSec: 351, preview: "https://p.scdn.co/mp3-preview/646b1af04284642727688e34458473670449ea66", spotify: "https://open.spotify.com/track/3oNVqllTnz7bHrY3f0nICg", search: "Phir Bhi Tumko Chaahunga Arijit Singh Half Girlfriend", family: "family-domestic-poster", year: "2017", devanagari: "फिर भी चाहूंगा", english: "JIO 4G STREAMING", dictDef: "[Vernacular Memory: 2017 Jio 4G Launch • YouTube streaming without buffering]", palette: { bg: "#1a162b", paper: "#ece8f8", accent: "#8b5cf6", ink: "#0e0a1c" }, objects: [{ text: "💳 Jio 4G Sim Card", pos: "obj-top-left" }, { text: "🍟 Canteen_Bill.jpg", pos: "obj-top-right" }, { text: "🎧 White Earbuds", pos: "obj-center-right" }], kicker: "2017 • JIO 4G REVOLUTION ERA", memory: "4G Jio sim cards just launched. Suddenly everyone was streaming songs live on YouTube.", quote: "“Jio Ka speed fast hai aaj, stream hone laga!”", chat: [["Friend", "Jio sim mila kya?"], ["You", "line mein 2 ghante laga tha bhai!"], ["Friend", "ab YouTube HD chala bina buffer ke 😂"]], files: [["Phir_Bhi_Tumko_Chaahunga.mp3", "DONE"], ["Jio_Welcome_Offer.png", "220 KB"]] },
+      { num: "06", title: "Bol Do Na Zara", artist: "Armaan Malik", album: "Azhar (2016)", durSec: 292, preview: "https://p.scdn.co/mp3-preview/b6ac25635bdfe37330cc5717c53d64bdf69bd46f", spotify: "https://open.spotify.com/track/6eO9LvEiMqh1CAsa6y3wXP", search: "Bol Do Na Zara Armaan Malik Azhar", family: "family-pop-collage", year: "2016", devanagari: "बोल दो ना ज़रा", english: "CLASSROOM BACKBENCH", dictDef: "[Vernacular Memory: 2016 Afternoon Lecture • Earphone under hoodie]", palette: { bg: "#211a12", paper: "#f8f0e4", accent: "#d97706", ink: "#120d08" }, objects: [{ text: "✏️ Rough Sketchbook", pos: "obj-top-left" }, { text: "📒 Lecture_Notes.pdf", pos: "obj-top-right" }, { text: "🖋️ Reynolds Gel Pen", pos: "obj-center-right" }], kicker: "2016 • CLASSROOM BACKBENCH", memory: "Hiding one side of earphone under hoodie during boring afternoon lecture.", quote: "“bol do na zara... dil mein jo hai chhipa.”", chat: [["You", "right earbud side tera"], ["Friend", "volume level 4 pe rakh, ma'am dekh legi"]], files: [["Bol_Do_Na_Zara.mp3", "DONE"], ["Lecture_Notes_Unit3.pdf", "3.1 MB"]] },
+      { num: "07", title: "Agar Tum Saath Ho", artist: "Alka Yagnik, Arijit Singh", album: "Tamasha (2015)", durSec: 341, preview: "https://p.scdn.co/mp3-preview/337567e59bd647a7294a8c0afefa9ccf3e8a6d27", spotify: "https://open.spotify.com/track/3hkC9EHFZNQPXrtl8WPHnX", search: "Agar Tum Saath Ho Alka Yagnik Arijit Singh Tamasha", family: "family-domestic-poster", year: "2015", devanagari: "अगर तुम साथ हो", english: "TEA STALL RADIO", dictDef: "[Vernacular Memory: 2015 Monsoon Tea Stall • Steaming kulhad chai & rain tarpaulin]", palette: { bg: "#102120", paper: "#e4f4f2", accent: "#0d9488", ink: "#081211" }, objects: [{ text: "☕ Kulhad Chai Cup", pos: "obj-top-left" }, { text: "🌧️ Rainy_Chai.jpg", pos: "obj-top-right" }, { text: "📻 Old Shop Radio", pos: "obj-center-right" }], kicker: "2015 • ROADSIDE TEA STALL", memory: "Rainy evening at tea stall after coaching class. Steaming kulhad chai in hand.", quote: "“behti rehti hai nahar... rehne do.”", chat: [["Friend", "chai pine chale?"], ["You", "coaching khatam karke aata hoon"], ["Friend", "barish ho rahi hai zabardast"]], files: [["Agar_Tum_Saath_Ho.mp3", "DONE"], ["Rainy_Evening_Chai.jpg", "1.2 MB"]] },
+      { num: "08", title: "Lo Maan Liya", artist: "Arijit Singh", album: "Raaz Reboot (2016)", durSec: 300, preview: "https://p.scdn.co/mp3-preview/d6e2c5dfb42e40d8145459657cb68e36cb95e83b", spotify: "https://open.spotify.com/track/2wJ9d1Gfj8OqcznPAroqvh", search: "Lo Maan Liya Arijit Singh Raaz Reboot", family: "family-typo-poster", year: "2016", devanagari: "लो मान लिया", english: "MIDNIGHT DUMP", dictDef: "[Vernacular Memory: 2016 Winter Midnight • Quilt & dark mode laptop glow]", palette: { bg: "#10121c", paper: "#eae6f8", accent: "#6d28d9", ink: "#0a0a12" }, objects: [{ text: "🕯️ Desk Lamp & Pen", pos: "obj-top-left" }, { text: "📄 Assignment.docx", pos: "obj-top-right" }], kicker: "2016 • WINTER MIDNIGHT DESK", memory: "Late night in winter room under heavy quilt. Staring at laptop screen light.", quote: "“Lo maan liya humne... hai pyar nahi tumko.”", chat: [["You", "so gaye?"], ["Friend", "nahi, assignments complete kar raha hoon"]], files: [["Lo_Maan_Liya_Arijit.mp3", "DONE"], ["Assignment_Submission.docx", "64 KB"]] },
+      { num: "09", title: "Main Rahoon Ya Na Rahoon", artist: "Armaan Malik", album: "Single (2015)", durSec: 309, preview: "https://p.scdn.co/mp3-preview/94089142acb23fa52c72dcd9a88bd7892f14249d", spotify: "https://open.spotify.com/track/6f3ANRNQ8nCiPZ6VqXqq93", search: "Main Rahoon Ya Na Rahoon Armaan Malik", family: "family-pop-collage", year: "2015", devanagari: "मैं रहूं या ना रहूं", english: "SUNSET RAILWAY", dictDef: "[Vernacular Memory: 2015 Sunset Train Window • WhatsApp YouTube video links]", palette: { bg: "#281912", paper: "#f8eee8", accent: "#ea580c", ink: "#120a06" }, objects: [{ text: "🎫 Railway Ticket Stub", pos: "obj-top-left" }, { text: "🔗 YouTube_Link.url", pos: "obj-top-right" }], kicker: "2015 • SUNSET RAILWAY WINDOW", memory: "Music videos were shared directly across early WhatsApp groups on train journeys.", quote: "“Main rahoon ya na rahoon... tum me kahin baaki rahoonga.”", chat: [["Friend", "YouTube link check kar"], ["You", "kon sa video?"], ["Friend", "Armaan Malik new single"]], files: [["Main_Rahoon_Ya_Na_Rahoon.mp3", "DONE"], ["YouTube_Link_Shared.url", "1 KB"]] },
+      { num: "10", title: "Jeena Jeena", artist: "Atif Aslam", album: "Badlapur (2015)", durSec: 228, preview: "https://p.scdn.co/mp3-preview/83ff15debc89b5f652f0e2fd01fb2830957a055c", spotify: "https://open.spotify.com/track/5lKE040hUfDAKOR8HLG92p", search: "Jeena Jeena Atif Aslam Badlapur", family: "family-archival-photo", year: "2015", devanagari: "जीना जीना", english: "AUTO RICKSHAW NIGHT", dictDef: "[Vernacular Memory: 2015 Auto Rickshaw Night • Atif Aslam ringtone era]", palette: { bg: "#211912", paper: "#f8f2e8", accent: "#b45309", ink: "#100a06" }, objects: [{ text: "💾 SanDisk 2GB SD Card", pos: "obj-top-left" }, { text: "🔔 Atif_Ringtone.mp3", pos: "obj-top-right" }], kicker: "2015 • AUTO-RICKSHAW NIGHT DRIVE", memory: "Atif Aslam's voice echoed through every college hostel corridor and autorickshaw.", quote: "“Dehliz pe mere dil ki jo rakhe hain tune kadam…”", chat: [["Friend", "Atif Aslam is legend bro"], ["You", "true! Jeena Jeena is top tier"]], files: [["Jeena_Jeena_Atif.mp3", "DONE"], ["Atif_Ringtone.mp3", "450 KB"]] }
     ]
   },
   {
     id: "playlist-02",
-    title: "2008-2014 Early Desi Bluetooth Mix",
+    title: "2. 2008-2014 Early Desi Bluetooth Mix",
     spotifyUrl: "https://open.spotify.com/playlist/37i9dQZF1EJA9QOD8Tyrqq",
     tracks: [
-      { num: "01", title: "Pehli Nazar Mein", artist: "Atif Aslam", album: "Race (2008)", durSec: 312, ytId: "BadB1z-V_qU", preview: "", spotify: "https://open.spotify.com/track/6fW78cd0p3ZDUzoqvx2Xqe", search: "Pehli Nazar Mein Atif Aslam Race", family: "family-typo-poster", year: "2008", devanagari: "पहली नज़र में", english: "SONG BHEJ BLUETOOTH SE", dictDef: "[Vernacular Memory: 2008 Nokia Bluetooth Transfer • 2 mins remaining]", palette: { bg: "#2a1a0f", paper: "#fdf8ee", accent: "#f97316", ink: "#160e06" }, objects: [{ text: "📱 Nokia N73 Music", pos: "obj-top-left" }, { text: "📶 Bluetooth_Transfer.amr", pos: "obj-top-right" }], kicker: "2008 • BLUETOOTH ERA", memory: "Sending songs via Bluetooth outside coaching class. Waiting 3 minutes per MP3.", quote: "“bhai Bluetooth se song bhej na!”", chat: [["You", "sending song?"], ["Friend", "turn on Bluetooth visibility"]], files: [["Pehli_Nazar_Main.mp3", "DONE"]] },
-      { num: "02", title: "Zara Sa", artist: "KK", album: "Jannat (2008)", durSec: 304, ytId: "d6P_1x8eH4M", preview: "", spotify: "https://open.spotify.com/track/37i9dQZF1EJA9QOD8Tyrqq", search: "Zara Sa KK Jannat 2008", family: "family-archival-photo", year: "2008", devanagari: "ज़रा सा दिल में", english: "KK FOREVER LEGEND", dictDef: "[Vernacular Memory: 2008 Emraan Hashmi KK Melodies]", palette: { bg: "#1f1024", paper: "#f4eaf8", accent: "#a855f7", ink: "#100614" }, objects: [{ text: "📻 FM Radio 93.5", pos: "obj-top-left" }, { text: "💿 Jannat_Songs.zip", pos: "obj-top-right" }], kicker: "2008 • KK ERA", memory: "KK's legendary vocals playing on 93.5 Red FM on late night study sessions.", quote: "“Zara sa dil mein de jagah tu...”", chat: [["Friend", "KK songs hit different!"], ["You", "true bro Jannat album is goat"]], files: [["Zara_Sa_KK.mp3", "DONE"]] }
+      { num: "01", title: "Pehli Nazar Mein", artist: "Atif Aslam", album: "Race (2008)", durSec: 312, preview: "https://p.scdn.co/mp3-preview/83ff15debc89b5f652f0e2fd01fb2830957a055c", spotify: "https://open.spotify.com/playlist/37i9dQZF1EJA9QOD8Tyrqq", search: "Pehli Nazar Mein Atif Aslam Race", family: "family-typo-poster", year: "2008", devanagari: "पहली नज़र में", english: "SONG BHEJ BLUETOOTH SE", dictDef: "[Vernacular Memory: 2008 Nokia Bluetooth Transfer • 2 mins remaining]", palette: { bg: "#2a1a0f", paper: "#fdf8ee", accent: "#f97316", ink: "#160e06" }, objects: [{ text: "📱 Nokia N73 Music", pos: "obj-top-left" }, { text: "📶 Bluetooth_Transfer.amr", pos: "obj-top-right" }], kicker: "2008 • BLUETOOTH ERA", memory: "Sending songs via Bluetooth outside coaching class. Waiting 3 minutes per MP3.", quote: "“bhai Bluetooth se song bhej na!”", chat: [["You", "sending song?"], ["Friend", "turn on Bluetooth visibility"]], files: [["Pehli_Nazar_Main.mp3", "DONE"]] },
+      { num: "02", title: "Zara Sa", artist: "KK", album: "Jannat (2008)", durSec: 304, preview: "https://p.scdn.co/mp3-preview/b563b5a5ae55db67d57004ac63651ebf8334cbcc", spotify: "https://open.spotify.com/playlist/37i9dQZF1EJA9QOD8Tyrqq", search: "Zara Sa KK Jannat 2008", family: "family-archival-photo", year: "2008", devanagari: "ज़रा सा दिल में", english: "KK FOREVER LEGEND", dictDef: "[Vernacular Memory: 2008 Emraan Hashmi KK Melodies]", palette: { bg: "#1f1024", paper: "#f4eaf8", accent: "#a855f7", ink: "#100614" }, objects: [{ text: "📻 FM Radio 93.5", pos: "obj-top-left" }, { text: "💿 Jannat_Songs.zip", pos: "obj-top-right" }], kicker: "2008 • KK ERA", memory: "KK's legendary vocals playing on 93.5 Red FM on late night study sessions.", quote: "“Zara sa dil mein de jagah tu...”", chat: [["Friend", "KK songs hit different!"], ["You", "true bro Jannat album is goat"]], files: [["Zara_Sa_KK.mp3", "DONE"]] },
+      { num: "03", title: "Emptiness (Tune Mere Jaana)", artist: "Rohan Rathore / Gajendra Verma", album: "Single (2011)", durSec: 285, preview: "https://p.scdn.co/mp3-preview/94089142acb23fa52c72dcd9a88bd7892f14249d", spotify: "https://open.spotify.com/playlist/37i9dQZF1EJA9QOD8Tyrqq", search: "Emptiness Gajendra Verma Tune Mere Jaana", family: "family-domestic-poster", year: "2011", devanagari: "तूने मेरे जाना", english: "VIRAL BLUETOOTH LEGEND", dictDef: "[Vernacular Memory: 2011 Viral Orkut Audio rumor era]", palette: { bg: "#18141c", paper: "#f2ecf8", accent: "#9333ea", ink: "#0e0a12" }, objects: [{ text: "💻 Orkut_Scrapbook.html", pos: "obj-top-left" }, { text: "📄 Rohan_Rathore_Story.txt", pos: "obj-top-right" }], kicker: "2011 • VIRAL INTERNET RUMOR ERA", memory: "The viral song shared via pendrives and bluetooth with fictional backstory.", quote: "“Yaaro sabhi dua karo... tune mere jaana kabhi nahi jaana.”", chat: [["Friend", "Rohan Rathore story heard?"], ["You", "yeah, everyone is sharing this MP3"]], files: [["Emptiness_Tune_Mere_Jaana.mp3", "DONE"]] }
     ]
   },
   {
     id: "playlist-03",
-    title: "Bollywood Monsoon & College Memories",
+    title: "3. Bollywood Monsoon & College Memories",
     spotifyUrl: "https://open.spotify.com/playlist/37i9dQZF1EJBj8gUjsRZNi",
     tracks: [
-      { num: "01", title: "Tum Hi Ho", artist: "Arijit Singh", album: "Aashiqui 2 (2013)", durSec: 262, ytId: "UMb8eXmupE4", preview: "", spotify: "https://open.spotify.com/playlist/37i9dQZF1EJBj8gUjsRZNi", search: "Tum Hi Ho Arijit Singh Aashiqui 2", family: "family-domestic-poster", year: "2013", devanagari: "तुम ही हो", english: "AFTER MIDNIGHT 2 AM", dictDef: "[Vernacular Memory: 2013 Midnight Facebook & Router Light]", palette: { bg: "#0d1b2a", paper: "#e0e8f5", accent: "#3b82f6", ink: "#060e18" }, objects: [{ text: "📶 Router Blink Light", pos: "obj-top-left" }, { text: "💬 FB_Chat_Seen.png", pos: "obj-top-right" }], kicker: "2013 • MIDNIGHT ROUTER GLOW", memory: "Room dark except monitor and router light. Staring at Facebook chat window.", quote: "“seen kyun nahi kiya?”", chat: [["You", "online?"], ["Them", "yeah"], ["You", "nothing."]], files: [["Tum_Hi_Ho.mp3", "DONE"]] }
+      { num: "01", title: "Tum Hi Ho", artist: "Arijit Singh", album: "Aashiqui 2 (2013)", durSec: 262, preview: "https://p.scdn.co/mp3-preview/548d14b6ccc54b4c82aa62570029f4a6b6e0af08", spotify: "https://open.spotify.com/playlist/37i9dQZF1EJBj8gUjsRZNi", search: "Tum Hi Ho Arijit Singh Aashiqui 2", family: "family-domestic-poster", year: "2013", devanagari: "तुम ही हो", english: "AFTER MIDNIGHT 2 AM", dictDef: "[Vernacular Memory: 2013 Midnight Facebook & Router Light]", palette: { bg: "#0d1b2a", paper: "#e0e8f5", accent: "#3b82f6", ink: "#060e18" }, objects: [{ text: "📶 Router Blink Light", pos: "obj-top-left" }, { text: "💬 FB_Chat_Seen.png", pos: "obj-top-right" }], kicker: "2013 • MIDNIGHT ROUTER GLOW", memory: "Room dark except monitor and router light. Staring at Facebook chat window.", quote: "“seen kyun nahi kiya?”", chat: [["You", "online?"], ["Them", "yeah"], ["You", "nothing."]], files: [["Tum_Hi_Ho.mp3", "DONE"]] },
+      { num: "02", title: "Channa Mereya", artist: "Arijit Singh", album: "Ae Dil Hai Mushkil (2016)", durSec: 289, preview: "https://p.scdn.co/mp3-preview/646b1af04284642727688e34458473670449ea66", spotify: "https://open.spotify.com/playlist/37i9dQZF1EJBj8gUjsRZNi", search: "Channa Mereya Arijit Singh", family: "family-archival-photo", year: "2016", devanagari: "अच्छा चलता हूँ", english: "DUAON MEIN YAAD RAKHNA", dictDef: "[Vernacular Memory: 2016 Farewell Night & Candle Glow]", palette: { bg: "#261510", paper: "#faf0e6", accent: "#c2410c", ink: "#140905" }, objects: [{ text: "🕯️ Farewell Candle", pos: "obj-top-left" }, { text: "📷 College_Farewell.jpg", pos: "obj-top-right" }], kicker: "2016 • COLLEGE FAREWELL NIGHT", memory: "End of final year. Everyone singing together on hostel lawn before leaving.", quote: "“Accha chalta hoon... duaon mein yaad rakhna.”", chat: [["Friend", "pack ho gaya luggage?"], ["You", "almost. leaving tomorrow morning 😢"]], files: [["Channa_Mereya.mp3", "DONE"]] }
     ]
   },
   {
     id: "playlist-04",
-    title: "Indie & Early YouTube Discoveries",
+    title: "4. Indie & Early YouTube Discoveries",
     spotifyUrl: "https://open.spotify.com/playlist/37i9dQZF1EJKV0K6HzwZG1",
     tracks: [
-      { num: "01", title: "Iktara", artist: "Kavita Seth, Amit Trivedi", album: "Wake Up Sid (2009)", durSec: 253, ytId: "fSS_R91Nimw", preview: "", spotify: "https://open.spotify.com/playlist/37i9dQZF1EJKV0K6HzwZG1", search: "Iktara Kavita Seth Wake Up Sid", family: "family-pop-collage", year: "2009", devanagari: "इकतारा", english: "NOTEBOOK MARGINS", dictDef: "[Vernacular Memory: 2009 Bus Ride Home & Diary Scribbles]", palette: { bg: "#2d2416", paper: "#faf3e0", accent: "#eab308", ink: "#18120a" }, objects: [{ text: "📓 School Diary 2009", pos: "obj-top-left" }, { text: "🎫 Bus_Ticket.pdf", pos: "obj-top-right" }], kicker: "2009 • NOTEBOOK MARGIN ERA", memory: "Songs that belonged to bus ride home and half-filled school notebooks.", quote: "“this one is for nobody. obviously.”", chat: [["Friend", "which song?"], ["You", "nothing lol"], ["Friend", "study kar"]], files: [["Iktara.mp3", "DONE"]] }
+      { num: "01", title: "Iktara", artist: "Kavita Seth, Amit Trivedi", album: "Wake Up Sid (2009)", durSec: 253, preview: "https://p.scdn.co/mp3-preview/337567e59bd647a7294a8c0afefa9ccf3e8a6d27", spotify: "https://open.spotify.com/playlist/37i9dQZF1EJKV0K6HzwZG1", search: "Iktara Kavita Seth Wake Up Sid", family: "family-pop-collage", year: "2009", devanagari: "इकतारा", english: "NOTEBOOK MARGINS", dictDef: "[Vernacular Memory: 2009 Bus Ride Home & Diary Scribbles]", palette: { bg: "#2d2416", paper: "#faf3e0", accent: "#eab308", ink: "#18120a" }, objects: [{ text: "📓 School Diary 2009", pos: "obj-top-left" }, { text: "🎫 Bus_Ticket.pdf", pos: "obj-top-right" }], kicker: "2009 • NOTEBOOK MARGIN ERA", memory: "Songs that belonged to bus ride home and half-filled school notebooks.", quote: "“this one is for nobody. obviously.”", chat: [["Friend", "which song?"], ["You", "nothing lol"], ["Friend", "study kar"]], files: [["Iktara.mp3", "DONE"]] },
+      { num: "02", title: "Cold/Mess", artist: "Prateek Kuhad", album: "Cold/Mess (2018)", durSec: 260, preview: "https://p.scdn.co/mp3-preview/86c4d1ba84b89c0f25262d1f3d9cd00596887e25", spotify: "https://open.spotify.com/playlist/37i9dQZF1EJKV0K6HzwZG1", search: "Cold Mess Prateek Kuhad", family: "family-typo-poster", year: "2018", devanagari: "COLD / MESS", english: "BARACK OBAMA PLAYLIST", dictDef: "[Vernacular Memory: 2018 Spotify Launch & Indie Scene]", palette: { bg: "#161b26", paper: "#ebf0f8", accent: "#2563eb", ink: "#0c1018" }, objects: [{ text: "🎧 Wireless Bluetooth Pods", pos: "obj-top-left" }, { text: "📄 Spotify_India_Launch.news", pos: "obj-top-right" }], kicker: "2018 • INDIE WAVE & SPOTIFY LAUNCH", memory: "Prateek Kuhad's song went viral after appearing on year-end favorite music lists.", quote: "“I wish I could feel the way I did when I was young...”", chat: [["Friend", "Prateek Kuhad song link check kar"], ["You", "yeah this track is super mellow"]], files: [["Cold_Mess.mp3", "DONE"]] }
     ]
   },
   {
     id: "playlist-05",
-    title: "Late Night Hostel & Cyber Café Mix",
+    title: "5. Late Night Hostel & Cyber Café Mix",
     spotifyUrl: "https://open.spotify.com/playlist/37i9dQZF1EJCHSuqPKpGIg",
     tracks: [
-      { num: "01", title: "Brown Rang", artist: "Yo Yo Honey Singh", album: "International Villager (2012)", durSec: 179, ytId: "PqFMFVcC5ac", preview: "", spotify: "https://open.spotify.com/playlist/37i9dQZF1EJCHSuqPKpGIg", search: "Brown Rang Yo Yo Honey Singh", family: "family-pop-collage", year: "2012", devanagari: "ब्राउन रंग", english: "CYBER CAFÉ LAN", dictDef: "[Vernacular Memory: 2012 Cyber Café Counter Strike & SongsPK]", palette: { bg: "#1f2416", paper: "#f4f8e4", accent: "#84cc16", ink: "#0e120a" }, objects: [{ text: "🎮 Counter Strike 1.6", pos: "obj-top-left" }, { text: "💻 Cyber_Cafe_Bill.pdf", pos: "obj-top-right" }], kicker: "2012 • CYBER CAFÉ LAN ERA", memory: "Gaming shop louder than tea stall outside. Somebody yelling 'LAN laga!'", quote: "“ek ghanta aur.”", chat: [["You", "server bana"], ["Friend", "1 min"], ["Owner", "time baki 08:12"]], files: [["Brown_Rang.mp3", "DONE"]] }
+      { num: "01", title: "Brown Rang", artist: "Yo Yo Honey Singh", album: "International Villager (2012)", durSec: 179, preview: "https://p.scdn.co/mp3-preview/bd81daa82f9ef99a27aa6be34325623f8ec8ccb4", spotify: "https://open.spotify.com/playlist/37i9dQZF1EJCHSuqPKpGIg", search: "Brown Rang Yo Yo Honey Singh", family: "family-pop-collage", year: "2012", devanagari: "ब्राउन रंग", english: "CYBER CAFÉ LAN", dictDef: "[Vernacular Memory: 2012 Cyber Café Counter Strike & SongsPK]", palette: { bg: "#1f2416", paper: "#f4f8e4", accent: "#84cc16", ink: "#0e120a" }, objects: [{ text: "🎮 Counter Strike 1.6", pos: "obj-top-left" }, { text: "💻 Cyber_Cafe_Bill.pdf", pos: "obj-top-right" }], kicker: "2012 • CYBER CAFÉ LAN ERA", memory: "Gaming shop louder than tea stall outside. Somebody yelling 'LAN laga!'", quote: "“ek ghanta aur.”", chat: [["You", "server bana"], ["Friend", "1 min"], ["Owner", "time baki 08:12"]], files: [["Brown_Rang.mp3", "DONE"]] }
+    ]
+  },
+  {
+    id: "playlist-06",
+    title: "6. 2010s Romantic & Heartbreak Melodies",
+    spotifyUrl: "https://open.spotify.com/playlist/37i9dQZF1EJHvL0BbJ0UiK",
+    tracks: [
+      { num: "01", title: "Galliyan", artist: "Ankit Tiwari", album: "Ek Villain (2014)", durSec: 321, preview: "https://p.scdn.co/mp3-preview/977c8127cce9121dedd3f6604b8ca0b978909cfa", spotify: "https://open.spotify.com/playlist/37i9dQZF1EJHvL0BbJ0UiK", search: "Galliyan Ek Villain Ankit Tiwari", family: "family-pop-collage", year: "2014", devanagari: "तू मेरी गलियां", english: "SUBURBAN EVENING", dictDef: "[Vernacular Memory: 2014 Scooter Drive & Streetlamp]", palette: { bg: "#241c12", paper: "#fcf6e8", accent: "#d97706", ink: "#120e08" }, objects: [{ text: "🛵 Scooter Keys", pos: "obj-top-left" }, { text: "🎵 Galliyan_Unplugged.mp3", pos: "obj-top-right" }], kicker: "2014 • SUBURBAN EVENING", memory: "Riding scooter near neighborhood park as yellow streetlights turned on.", quote: "“Tu meri galliyan... in galliyan mein kho jaaoon.”", chat: [["Friend", "kahan hai?"], ["You", "park ke paas hoon"]], files: [["Galliyan.mp3", "DONE"]] }
     ]
   }
 ];
@@ -757,9 +728,7 @@ const state = {
   i: 0,
   playing: false,
   sec: 0,
-  dur: 30,
-  ytPlayer: null,
-  ytReady: false,
+  dur: 240,
   timer: null,
   toastTimer: null
 };
@@ -780,7 +749,7 @@ pSelect.onchange = (e) => {
   state.i = 0;
   populateTrackSelect();
   render();
-  if (state.playing) loadAndPlayCurrentSong();
+  if (state.playing) playCurrentSong();
 };
 
 function populateTrackSelect() {
@@ -799,63 +768,31 @@ populateTrackSelect();
 $('trackSelect').onchange = (e) => {
   state.i = parseInt(e.target.value, 10);
   render();
-  if (state.playing) loadAndPlayCurrentSong();
+  if (state.playing) playCurrentSong();
 };
 
-// YOUTUBE IFRAME PLAYER API INTEGRATION FOR 100% FULL SONGS
-function onYouTubeIframeAPIReady() {
-  state.ytPlayer = new YT.Player('ytPlayer', {
-    height: '1',
-    width: '1',
-    playerVars: {
-      autoplay: 0,
-      controls: 0,
-      disablekb: 1,
-      fs: 0,
-      rel: 0,
-      modestbranding: 1
-    },
-    events: {
-      onReady: () => { state.ytReady = true; },
-      onStateChange: (event) => {
-        // YT.PlayerState.ENDED === 0
-        if (event.data === 0) {
-          nextTrack();
-        }
-      }
-    }
-  });
-}
-
-function loadAndPlayCurrentSong() {
+function playCurrentSong() {
   const t = PLAYLISTS[state.activePlaylistIdx].tracks[state.i];
   state.playing = true;
+  state.sec = 0;
+  state.dur = t.durSec || 240;
   
-  if (state.ytReady && state.ytPlayer && t.ytId) {
-    state.ytPlayer.loadVideoById(t.ytId);
-    state.ytPlayer.playVideo();
-  } else {
-    // Fallback to secondary preview engine
-    const audio = $('audioEngine');
-    audio.src = t.preview || 'https://p.scdn.co/mp3-preview/75529a810276ed871f297e01e6315dad9d6320ff';
+  const audio = $('audioEngine');
+  if (t.preview) {
+    audio.src = t.preview;
+    audio.currentTime = 0;
     audio.play().catch(() => {});
   }
   
   clearInterval(state.timer);
   state.timer = setInterval(() => {
-    if (state.ytReady && state.ytPlayer && state.ytPlayer.getCurrentTime) {
-      state.sec = state.ytPlayer.getCurrentTime() || 0;
-      state.dur = state.ytPlayer.getDuration() || t.durSec || 240;
-    } else {
-      state.sec += 0.25;
-      state.dur = t.durSec || 240;
-    }
+    state.sec += 1;
     const pct = Math.min(100, (state.sec / state.dur) * 100);
     $('timelineFill').style.width = pct + '%';
     $('elapsed').textContent = fmt(state.sec);
     $('duration').textContent = fmt(state.dur);
-    if (state.sec >= state.dur && state.dur > 0) nextTrack();
-  }, 250);
+    if (state.sec >= state.dur) nextTrack();
+  }, 1000);
   
   updatePlayState();
   showToast('♫ Full Song Playing: ' + t.title);
@@ -863,9 +800,6 @@ function loadAndPlayCurrentSong() {
 
 function pauseCurrentSong() {
   state.playing = false;
-  if (state.ytReady && state.ytPlayer && state.ytPlayer.pauseVideo) {
-    state.ytPlayer.pauseVideo();
-  }
   $('audioEngine').pause();
   clearInterval(state.timer);
   updatePlayState();
@@ -959,21 +893,21 @@ function nextTrack() {
   const currentPlaylist = PLAYLISTS[state.activePlaylistIdx];
   state.i = (state.i + 1) % currentPlaylist.tracks.length;
   render();
-  if (state.playing) loadAndPlayCurrentSong();
+  if (state.playing) playCurrentSong();
 }
 
 function prevTrack() {
   const currentPlaylist = PLAYLISTS[state.activePlaylistIdx];
   state.i = (state.i - 1 + currentPlaylist.tracks.length) % currentPlaylist.tracks.length;
   render();
-  if (state.playing) loadAndPlayCurrentSong();
+  if (state.playing) playCurrentSong();
 }
 
 function shuffleTrack() {
   const currentPlaylist = PLAYLISTS[state.activePlaylistIdx];
   state.i = Math.floor(Math.random() * currentPlaylist.tracks.length);
   render();
-  if (state.playing) loadAndPlayCurrentSong();
+  if (state.playing) playCurrentSong();
   showToast('Shuffled Track: ' + currentPlaylist.tracks[state.i].title);
 }
 
@@ -984,7 +918,7 @@ function triggerBluetooth() {
 
 // Controls
 $('playBtn').onclick = () => {
-  if (state.playing) pauseCurrentSong(); else loadAndPlayCurrentSong();
+  if (state.playing) pauseCurrentSong(); else playCurrentSong();
 };
 $('nextBtn').onclick = nextTrack;
 $('prevBtn').onclick = prevTrack;
@@ -998,10 +932,7 @@ $('notesBtn').onclick = () => { $('notebookModal').style.display = 'block'; };
 $('timeline').onclick = (e) => {
   const r = e.currentTarget.getBoundingClientRect();
   const pct = (e.clientX - r.left) / r.width;
-  state.sec = pct * state.dur;
-  if (state.ytReady && state.ytPlayer && state.ytPlayer.seekTo) {
-    state.ytPlayer.seekTo(state.sec, true);
-  }
+  state.sec = Math.floor(pct * state.dur);
   $('elapsed').textContent = fmt(state.sec);
   $('timelineFill').style.width = (pct * 100) + '%';
 };
@@ -1027,7 +958,7 @@ $('chatForm').onsubmit = (e) => {
 
 window.addEventListener('keydown', e => {
   if (['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
-  if (e.key === ' ') { e.preventDefault(); if (state.playing) pauseCurrentSong(); else loadAndPlayCurrentSong(); }
+  if (e.key === ' ') { e.preventDefault(); if (state.playing) pauseCurrentSong(); else playCurrentSong(); }
   if (e.key.toLowerCase() === 'r') shuffleTrack();
   if (e.key.toLowerCase() === 'c') $('chatWin').classList.toggle('hidden');
   if (e.key.toLowerCase() === 'd') $('downloadsWin').classList.toggle('hidden');
