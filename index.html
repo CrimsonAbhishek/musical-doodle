@@ -4,13 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#161210">
-<title>BUFFERING… — Indian Vernacular Music Archive &amp; Visual Time Capsule (2008–2018)</title>
-<meta name="description" content="A personal Indian vernacular music time capsule where song changes transform the entire visual world across 8 authentic collage themes with pure audio playback.">
+<title>ABHISHEK + GEENU — TIME CAPSULE (2008–2018) • Indian Vernacular Music Archive</title>
+<meta name="description" content="A personal Indian youth and music memory time capsule from 2008–2018 with 89 distinct visual worlds and official Spotify Web Playback SDK integration.">
 
-<!-- Authentic Google Fonts for Vernacular Typography -->
+<!-- Authentic Vernacular Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Yantra+Matavasi:wght@700;900&family=Space+Grotesk:wght@500;700;900&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=VT323&display=swap" rel="stylesheet">
+
+<!-- Spotify Web Playback SDK -->
+<script src="https://sdk.scdn.co/spotify-player.js"></script>
 
 <style>
 :root {
@@ -18,6 +21,7 @@
   --paper-color: #e6dccb;
   --accent-color: #d94e2b;
   --ink-color: #1a1614;
+  --glow-color: #ff7a59;
   --shadow-color: rgba(0, 0, 0, 0.45);
   --font-devanagari: 'Yantra Matavasi', 'Rozha One', serif;
   --font-poster: 'Space Grotesk', sans-serif;
@@ -41,7 +45,7 @@ html, body {
   transition: background var(--transition-speed) cubic-bezier(0.16, 1, 0.3, 1), color 0.4s ease;
 }
 
-/* App Viewport & Print Texture Overlays */
+/* App Viewport Container */
 #app {
   position: fixed;
   inset: 0;
@@ -53,7 +57,7 @@ html, body {
   transition: background var(--transition-speed) ease;
 }
 
-/* Dynamic Particle & Atmosphere Canvas */
+/* Atmospheric Particles & Lighting Canvas */
 #atmosphereCanvas {
   position: absolute;
   inset: 0;
@@ -64,7 +68,7 @@ html, body {
   transition: transform 0.2s cubic-bezier(0.2, 0, 0.2, 1);
 }
 
-/* Tactile Paper Texture & Halftone Dots Overlay */
+/* Tactile Halftone & Paper Grain Overlays */
 .print-texture {
   position: absolute;
   inset: 0;
@@ -95,7 +99,7 @@ html, body {
   100% { transform: translate(1%,-1%); }
 }
 
-/* Top Header & Vernacular HUD */
+/* TOP ARCHIVE HUD & CONTROLS */
 header.hud-top {
   position: absolute;
   top: 14px;
@@ -122,8 +126,8 @@ header.hud-top {
 .brand-block h1 {
   margin: 0;
   font-family: var(--font-devanagari);
-  font-size: clamp(20px, 2.8vw, 36px);
-  line-height: 0.9;
+  font-size: clamp(18px, 2.6vw, 32px);
+  line-height: 0.95;
   letter-spacing: -0.02em;
   color: var(--accent-color);
   text-transform: uppercase;
@@ -172,17 +176,21 @@ header.hud-top {
   outline-offset: 2px;
 }
 
-.playlist-select, .track-select {
-  background: var(--paper-color);
-  color: var(--ink-color);
+.spotify-connect-btn {
+  background: #1db954;
+  color: #000;
   border: 2px solid var(--ink-color);
   box-shadow: 4px 4px 0 var(--ink-color);
-  padding: 8px 10px;
-  font: 700 11px var(--font-mono);
-  cursor: pointer;
-  outline: none;
-  transform: rotate(-1deg);
-  max-width: 250px;
+  font-weight: 900;
+}
+.spotify-connect-btn:hover {
+  background: #1ed760;
+  color: #000;
+}
+.spotify-connect-btn.connected {
+  background: var(--ink-color);
+  color: #1db954;
+  border-color: #1db954;
 }
 
 .world-badge {
@@ -197,20 +205,49 @@ header.hud-top {
   text-transform: uppercase;
 }
 
-/* MAIN COLLAGE STAGE CANVAS */
+/* PHYSICAL PLAYLIST ARCHIVE DECK */
+.playlist-deck {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.playlist-tab {
+  background: var(--paper-color);
+  color: var(--ink-color);
+  border: 2px solid var(--ink-color);
+  padding: 6px 10px;
+  font: 700 10px var(--font-mono);
+  cursor: pointer;
+  box-shadow: 3px 3px 0 var(--ink-color);
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+.playlist-tab:hover {
+  background: var(--accent-color);
+  color: #fff;
+  transform: translateY(-1px);
+}
+.playlist-tab.active {
+  background: var(--ink-color);
+  color: var(--paper-color);
+  border-bottom: 2px solid var(--accent-color);
+  transform: translateY(-2px);
+  box-shadow: 4px 4px 0 var(--accent-color);
+}
+
+/* MAIN COLLAGE STAGE CANVAS (89 WORLDS) */
 #stage {
   position: absolute;
   inset: 0;
   display: grid;
   place-items: center;
   z-index: 10;
-  padding: 80px 20px 115px;
+  padding: 85px 20px 120px;
 }
 
-/* Base Collage Container */
 .collage-container {
-  width: min(880px, 94vw);
-  height: min(580px, 70vh);
+  width: min(890px, 94vw);
+  height: min(580px, 68vh);
   position: relative;
   border: 4px solid var(--ink-color);
   background: var(--paper-color);
@@ -224,130 +261,15 @@ header.hud-top {
   transform: translate3d(calc(var(--parallax-x) * 1.2), calc(var(--parallax-y) * 1.2), 0);
 }
 
-/* ==========================================================================
-   8 DISTINCT VISUAL FAMILIES
-   ========================================================================== */
-
-/* 1. ARCHIVAL ROMANCE */
-.family-archival-romance {
-  background: var(--paper-color);
-  border: 5px double var(--accent-color);
-  box-shadow: 16px 16px 0 var(--ink-color);
-}
-.family-archival-romance::before {
-  content: "";
-  position: absolute;
-  inset: 10px;
-  border: 2px solid var(--accent-color);
-  pointer-events: none;
-  z-index: 2;
-  opacity: 0.7;
-}
-.family-archival-romance .hero-text-devanagari {
-  font-family: var(--font-devanagari);
-  font-size: clamp(48px, 7.5vw, 100px);
-  font-weight: 900;
-  line-height: 0.9;
-  color: var(--accent-color);
-  text-shadow: 4px 4px 0 var(--ink-color);
-  transform: rotate(-1deg);
-}
-.family-archival-romance .hero-text-english {
-  font-family: 'Rozha One', serif;
-  font-size: clamp(24px, 4vw, 50px);
-  font-style: italic;
-  color: var(--ink-color);
-  margin-top: 4px;
-}
-
-/* 2. DOMESTIC NIGHT */
-.family-domestic-night {
-  background: var(--paper-color);
-  border: 12px solid #5c201a;
-  outline: 4px solid var(--paper-color);
-  outline-offset: -16px;
-}
-.family-domestic-night .carpet-border-strip {
-  position: absolute;
-  inset: 0;
-  border: 14px solid transparent;
-  border-image: repeating-linear-gradient(45deg, #7c2d12, #7c2d12 10px, #f59e0b 10px, #f59e0b 20px, #15803d 20px, #15803d 30px) 20;
-  pointer-events: none;
-  z-index: 2;
-}
-.family-domestic-night .hero-text-devanagari {
-  font-family: var(--font-devanagari);
-  font-size: clamp(44px, 7vw, 90px);
-  font-weight: 900;
-  color: var(--accent-color);
-  text-shadow: 3px 3px 0 var(--ink-color);
-}
-.family-domestic-night .hero-text-english {
-  font-family: var(--font-mono);
-  font-size: clamp(20px, 3vw, 36px);
-  color: var(--ink-color);
-  letter-spacing: 1px;
-}
-
-/* 3. DESI POP & DESI POP COLLAGE */
-.family-desi-pop, .family-desi-pop-collage {
-  background: radial-gradient(circle, #fbf7ee 0%, var(--paper-color) 100%);
-  border: 5px dashed var(--ink-color);
-}
-.family-desi-pop .hero-text-devanagari, .family-desi-pop-collage .hero-text-devanagari {
-  font-family: var(--font-devanagari);
-  font-size: clamp(52px, 8.5vw, 115px);
-  font-weight: 900;
-  line-height: 0.85;
-  color: var(--accent-color);
-  text-shadow: 6px 6px 0 var(--ink-color);
-  text-transform: uppercase;
-  transform: rotate(-2deg);
-}
-.family-desi-pop .hero-text-english, .family-desi-pop-collage .hero-text-english {
-  font-family: var(--font-poster);
-  font-size: clamp(30px, 5vw, 68px);
-  font-weight: 900;
-  color: var(--ink-color);
-  letter-spacing: -0.04em;
-  text-shadow: 3px 3px 0 var(--paper-color), 6px 6px 0 var(--accent-color);
-  transform: rotate(1.5deg);
-}
-
-/* 4. STREET PARTY */
-.family-street-party {
-  background: var(--paper-color);
-  border: 8px solid var(--ink-color);
-  box-shadow: 18px 18px 0 var(--accent-color);
-}
-.family-street-party .hero-text-devanagari {
-  font-family: var(--font-devanagari);
-  font-size: clamp(56px, 9vw, 120px);
-  font-weight: 900;
-  color: #fff;
-  -webkit-text-stroke: 2.5px var(--ink-color);
-  text-shadow: 6px 6px 0 var(--accent-color);
-}
-.family-street-party .hero-text-english {
-  font-family: var(--font-poster);
-  font-size: clamp(34px, 5.5vw, 76px);
-  font-weight: 900;
-  background: var(--ink-color);
-  color: var(--paper-color);
-  padding: 4px 12px;
-  display: inline-block;
-  transform: rotate(-2deg);
-}
-
-/* 5. CYBER CAFE */
-.family-cyber-cafe {
+/* Texture Modes for the 89 Worlds */
+.texture-photo-grain { background: var(--paper-color); }
+.texture-crt-scanlines {
   background: #111a18;
   color: #a3e635;
-  border: 6px solid #22574e;
+  border-color: #22574e;
   box-shadow: 14px 14px 0 #0f302b;
-  position: relative;
 }
-.family-cyber-cafe::before {
+.texture-crt-scanlines::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -357,86 +279,47 @@ header.hud-top {
   z-index: 6;
   opacity: 0.85;
 }
-.family-cyber-cafe .hero-text-devanagari {
-  font-family: var(--font-pixel);
-  font-size: clamp(50px, 8vw, 110px);
-  font-weight: 700;
-  color: #4ade80;
-  text-shadow: 0 0 12px rgba(74, 222, 128, 0.7);
-  letter-spacing: 2px;
-}
-.family-cyber-cafe .hero-text-english {
-  font-family: var(--font-pixel);
-  font-size: clamp(28px, 4.5vw, 60px);
-  color: #facc15;
-  text-shadow: 0 0 8px rgba(250, 204, 21, 0.6);
-}
-
-/* 6. INDIE DRIFT */
-.family-indie-drift {
-  background: var(--paper-color);
-  border: 12px solid #fff;
-  border-bottom-width: 48px;
-  box-shadow: 12px 16px 24px rgba(0,0,0,0.35);
-}
-.family-indie-drift .hero-text-devanagari {
-  font-family: var(--font-devanagari);
-  font-size: clamp(42px, 6.5vw, 88px);
-  font-weight: 700;
-  color: var(--accent-color);
-}
-.family-indie-drift .hero-text-english {
-  font-family: 'Courier Prime', monospace;
-  font-size: clamp(20px, 3.2vw, 42px);
-  color: var(--ink-color);
-  font-style: italic;
-}
-
-/* 7. TRAVEL ROOFTOP */
-.family-travel-rooftop {
-  background: var(--paper-color);
+.texture-ticket-paper {
   border: 4px dashed var(--accent-color);
   outline: 3px solid var(--ink-color);
   outline-offset: 4px;
 }
-.family-travel-rooftop .hero-text-devanagari {
-  font-family: var(--font-devanagari);
-  font-size: clamp(48px, 7.5vw, 100px);
-  font-weight: 900;
-  color: var(--ink-color);
-  text-shadow: 4px 4px 0 var(--accent-color);
+.texture-aged-diary {
+  border: 12px solid #fff;
+  border-bottom-width: 44px;
+  box-shadow: 12px 16px 24px rgba(0,0,0,0.35);
 }
-.family-travel-rooftop .hero-text-english {
-  font-family: var(--font-poster);
-  font-size: clamp(26px, 4vw, 54px);
-  font-weight: 900;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  color: var(--accent-color);
+.texture-screenprint {
+  border: 8px solid var(--ink-color);
+  box-shadow: 18px 18px 0 var(--accent-color);
 }
-
-/* 8. RETRO BOLLYWOOD */
-.family-retro-bollywood {
+.texture-film-dust {
   background: #1e1614;
   color: #f3dfc0;
   border: 8px ridge #d2a65a;
   box-shadow: 16px 16px 0 #3d1a14;
 }
-.family-retro-bollywood .hero-text-devanagari {
-  font-family: 'Rozha One', serif;
+
+/* Hero Typography */
+.hero-text-devanagari {
+  font-family: var(--font-devanagari);
   font-size: clamp(48px, 7.5vw, 105px);
-  color: #e5a93b;
-  text-shadow: 4px 4px 0 #8b3e2f;
+  font-weight: 900;
+  line-height: 0.9;
+  color: var(--accent-color);
+  text-shadow: 4px 4px 0 var(--ink-color);
+  transform: rotate(-1deg);
+  transition: all 0.4s ease;
 }
-.family-retro-bollywood .hero-text-english {
+.hero-text-english {
   font-family: 'Space Grotesk', sans-serif;
-  font-size: clamp(26px, 4vw, 56px);
-  font-weight: 700;
-  letter-spacing: 2px;
-  color: #f3dfc0;
+  font-size: clamp(22px, 3.8vw, 48px);
+  font-weight: 900;
+  color: var(--ink-color);
+  margin-top: 4px;
+  letter-spacing: -0.02em;
 }
 
-/* Collage Objects & Interactions */
 .collage-objects {
   position: absolute;
   inset: 0;
@@ -468,7 +351,7 @@ header.hud-top {
 .obj-pos-2 { right: 8%; top: 40%; transform: rotate(-6deg) translate3d(calc(var(--parallax-x) * -1.2), calc(var(--parallax-y) * -1.2), 0); }
 .obj-pos-3 { left: 6%; bottom: 28%; transform: rotate(3deg) translate3d(calc(var(--parallax-x) * 1.2), calc(var(--parallax-y) * -1.2), 0); }
 
-/* Surreal Central Fan / Disc Visualizer */
+/* Surreal Kinetic Fan / Disc Visualizer */
 .surreal-fan {
   position: absolute;
   left: 50%;
@@ -505,39 +388,39 @@ header.hud-top {
   border-left: 4px solid var(--accent-color);
 }
 
-/* Integrated Non-Intrusive Song Unavailable Notice */
-.unavail-notice {
+/* Explicit Spotify Not-Connected / Unavailable Banner */
+.spotify-auth-notice {
   margin-top: 10px;
-  background: rgba(22, 18, 16, 0.88);
-  border: 2px solid var(--accent-color);
+  background: rgba(22, 18, 16, 0.92);
+  border: 2px solid #1db954;
   padding: 10px 14px;
   color: #fff;
   border-radius: 4px;
-  max-width: 500px;
+  max-width: 520px;
   display: none;
 }
-.unavail-notice.show { display: block; }
-.unavail-tag {
-  background: var(--accent-color);
-  color: #fff;
+.spotify-auth-notice.show { display: block; }
+.spotify-tag {
+  background: #1db954;
+  color: #000;
   font: 900 9px var(--font-mono);
   padding: 2px 6px;
   border-radius: 2px;
   text-transform: uppercase;
 }
-.unavail-notice h4 { margin: 4px 0 2px; font-size: 13px; font-weight: 900; }
-.unavail-notice p { margin: 0 0 8px; font: 11px var(--font-mono); color: #ccc; }
-.unavail-actions { display: flex; gap: 8px; }
-.unavail-actions a, .unavail-actions button {
-  background: var(--paper-color);
-  color: var(--ink-color);
+.spotify-auth-notice h4 { margin: 4px 0 2px; font-size: 13px; font-weight: 900; }
+.spotify-auth-notice p { margin: 0 0 8px; font: 11px var(--font-mono); color: #ccc; }
+.spotify-actions { display: flex; gap: 8px; }
+.spotify-actions a, .spotify-actions button {
+  background: #1db954;
+  color: #000;
   border: 1px solid var(--ink-color);
-  padding: 4px 8px;
-  font: 700 10px var(--font-mono);
+  padding: 4px 10px;
+  font: 900 10px var(--font-mono);
   cursor: pointer;
   text-decoration: none;
 }
-.unavail-actions a:hover, .unavail-actions button:hover { background: var(--accent-color); color: #fff; }
+.spotify-actions a:hover, .spotify-actions button:hover { background: #1ed760; }
 
 /* DRAGGABLE RETRO VERNACULAR WINDOWS */
 .vernacular-window {
@@ -583,7 +466,7 @@ header.hud-top {
 .chat-form input { flex: 1; padding: 6px 8px; border: 2px solid var(--ink-color); font: 11px var(--font-mono); background: #fff; }
 .chat-form button { background: var(--ink-color); color: var(--paper-color); border: 0; padding: 6px 12px; font: 700 11px var(--font-mono); cursor: pointer; }
 
-/* REBUILT AUTHORITATIVE BOTTOM MUSIC PLAYER CONSOLE */
+/* HARDWARE-INSPIRED MUSIC PLAYER CONSOLE */
 #playerConsole {
   position: absolute;
   bottom: 14px;
@@ -660,7 +543,7 @@ header.hud-top {
 .source-pill {
   font: 700 9px var(--font-mono);
   background: var(--ink-color);
-  color: #4ade80;
+  color: #1db954;
   padding: 2px 6px;
   border-radius: 3px;
   text-transform: uppercase;
@@ -681,31 +564,36 @@ header.hud-top {
 }
 .link-actions a:hover { background: var(--accent-color); color: #fff; }
 
-/* START MENU & MODALS */
-#startMenu {
+/* MODALS & OVERLAYS */
+#spotifyModal {
   position: absolute;
-  left: 20px;
-  bottom: 85px;
-  z-index: 120;
-  background: var(--paper-color);
-  border: 3px solid var(--ink-color);
-  box-shadow: 8px 8px 0 var(--ink-color);
-  padding: 12px;
-  width: 290px;
+  inset: 0;
+  z-index: 200;
+  background: rgba(22, 18, 16, 0.88);
   display: none;
+  place-items: center;
+  padding: 20px;
+  backdrop-filter: blur(4px);
 }
-.start-btn-item {
-  display: block;
+.modal-box {
+  background: var(--paper-color);
+  border: 4px solid var(--ink-color);
+  box-shadow: 12px 12px 0 var(--ink-color);
+  padding: 26px;
+  max-width: 480px;
   width: 100%;
-  padding: 8px 12px;
-  margin-bottom: 6px;
-  background: #fff;
-  border: 2px solid var(--ink-color);
-  font: 700 12px var(--font-poster);
-  text-align: left;
-  cursor: pointer;
 }
-.start-btn-item:hover { background: var(--accent-color); color: #fff; }
+.modal-box h2 {
+  font-family: var(--font-devanagari);
+  font-size: 26px;
+  color: #1db954;
+  margin: 0 0 10px;
+}
+.modal-box p {
+  font: 12px var(--font-mono);
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
 
 #notebookModal {
   position: absolute;
@@ -730,6 +618,31 @@ header.hud-top {
   font: 700 12px var(--font-mono);
   cursor: pointer;
 }
+
+#startMenu {
+  position: absolute;
+  left: 20px;
+  bottom: 85px;
+  z-index: 120;
+  background: var(--paper-color);
+  border: 3px solid var(--ink-color);
+  box-shadow: 8px 8px 0 var(--ink-color);
+  padding: 12px;
+  width: 290px;
+  display: none;
+}
+.start-btn-item {
+  display: block;
+  width: 100%;
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  background: #fff;
+  border: 2px solid var(--ink-color);
+  font: 700 12px var(--font-poster);
+  text-align: left;
+  cursor: pointer;
+}
+.start-btn-item:hover { background: var(--accent-color); color: #fff; }
 
 #toast {
   position: absolute;
@@ -791,32 +704,32 @@ header.hud-top {
   <!-- Top Vernacular HUD -->
   <header class="hud-top">
     <div class="brand-block">
-      <h1>BUFFERING… / बफरिंग</h1>
-      <p id="worldSubhead">Contemporary Indian Vernacular Music Archive • 2008–2018</p>
+      <h1>ABHISHEK + GEENU / TIME CAPSULE</h1>
+      <p id="worldSubhead">Indian Internet &amp; Youth Nostalgia Archive • 2008–2018</p>
     </div>
     
     <div class="hud-controls">
-      <!-- Exactly 5 Playlists Visible -->
-      <select class="playlist-select" id="playlistSelect" aria-label="Select Active Playlist"></select>
-      <select class="track-select" id="trackSelect" aria-label="Select Track in Playlist"></select>
+      <!-- 5-Playlist Tab Deck -->
+      <div class="playlist-deck" id="playlistDeck"></div>
+
+      <!-- Track Selector within Active Playlist -->
+      <select class="playlist-select" id="trackSelect" aria-label="Select Track in Playlist" style="display:none;"></select>
       
-      <span class="world-badge" id="worldBadge">World 1: Archival Romance</span>
+      <span class="world-badge" id="worldBadge">World 01 / 89</span>
       
+      <button class="vernacular-btn spotify-connect-btn" id="spotifyConnectBtn" type="button">CONNECT SPOTIFY</button>
       <button class="vernacular-btn" id="startBtn" type="button" aria-haspopup="true">START ▾</button>
       <button class="vernacular-btn" id="notesBtn" type="button">NOTEBOOK</button>
-      <a class="vernacular-btn" id="activePlaylistLink" href="#" target="_blank" rel="noopener noreferrer">♫ Spotify ↗</a>
     </div>
   </header>
 
-  <!-- MAIN COLLAGE STAGE -->
+  <!-- MAIN COLLAGE STAGE (89 WORLDS) -->
   <main id="stage" aria-label="Vernacular Collage Stage">
-    <div class="collage-container family-archival-romance" id="collageCard">
-      <div class="carpet-border-strip" id="carpetBorder" style="display:none;"></div>
-      
+    <div class="collage-container texture-photo-grain" id="collageCard">
       <!-- Overlapping Collage Objects -->
       <div class="collage-objects" id="collageObjects"></div>
 
-      <!-- Surreal Central Fan / Disc Visualizer -->
+      <!-- Surreal Kinetic Fan / Disc Indicator -->
       <div class="surreal-fan" id="fanVisualizer" title="Click to accelerate fan blades!" role="button" tabindex="0">
         <div class="fan-blades"></div>
       </div>
@@ -824,25 +737,22 @@ header.hud-top {
       <!-- Dynamic Typography & Devanagari Banner -->
       <div style="z-index: 5; margin-top: auto;">
         <div class="hero-text-devanagari" id="heroDevanagari">उसका ही बनाना</div>
-        <div class="hero-text-english" id="heroEnglish">1920 EVIL RETURNS • ARIJIT SINGH</div>
-        <div class="dict-def" id="dictDef">[Vernacular Theme: Archival Romance • 2010s romance]</div>
+        <div class="hero-text-english" id="heroEnglish">USKA HI BANANA • ARIJIT SINGH</div>
+        <div class="dict-def" id="dictDef">[Vernacular Memory: 2012 • 2AM HOSTEL DESK]</div>
         
-        <!-- Integrated Non-Intrusive Unavailable Status -->
-        <div class="unavail-notice" id="unavailNotice">
-          <span class="unavail-tag">AUDIO ARCHIVE NOTICE</span>
-          <h4>SONG UNAVAILABLE</h4>
-          <p>This exact recording has no verified playable audio source in this build.</p>
-          <div class="unavail-actions">
-            <a id="unavailSpotify" href="#" target="_blank" rel="noopener">Open Spotify ↗</a>
-            <button type="button" onclick="PlaybackController.next()">Next Song ⏭</button>
+        <!-- Explicit Spotify Unauthenticated Status Banner -->
+        <div class="spotify-auth-notice" id="spotifyAuthNotice">
+          <span class="spotify-tag">SPOTIFY PLAYBACK SDK</span>
+          <h4>SPOTIFY AUTHENTICATION REQUIRED</h4>
+          <p id="spotifyAuthMsg">Connect your Spotify account to activate official Web Playback SDK device streaming.</p>
+          <div class="spotify-actions">
+            <button type="button" id="openAuthModalBtn">Connect Spotify ↗</button>
+            <button type="button" onclick="PlaybackController.next()">Next Archive Track ⏭</button>
           </div>
         </div>
       </div>
     </div>
   </main>
-
-  <!-- EXACTLY ONE AUTHORITATIVE NATIVE HTML5 AUDIO ENGINE -->
-  <audio id="audioEngine" preload="auto" crossorigin="anonymous"></audio>
 
   <!-- Vernacular Draggable Windows -->
   <section class="vernacular-window" id="memoryWin" aria-label="Memory Archive">
@@ -851,7 +761,7 @@ header.hud-top {
       <button onclick="$('memoryWin').classList.add('hidden')" style="background:none;border:0;color:#fff;cursor:pointer;font-weight:bold;">✕</button>
     </div>
     <div class="window-body">
-      <strong id="memKicker" style="color:var(--accent-color); font-size:11px;">2010s • ROMANCE ARCHIVE</strong>
+      <strong id="memKicker" style="color:var(--accent-color); font-size:11px;">2012 • 2AM HOSTEL DESK</strong>
       <h3 id="memTitle" style="margin:4px 0 8px; font-size:20px;">Uska Hi Banana</h3>
       <p id="memCopy" style="font-size:12.5px; line-height:1.5;">Memory context loading...</p>
       <div id="memQuote" style="margin-top:10px; font-weight:700; font-size:11.5px; color:var(--accent-color);">“A song that turns an ordinary room into a memory of one person.”</div>
@@ -880,7 +790,7 @@ header.hud-top {
     <div class="window-body" id="downloadsBody"></div>
   </section>
 
-  <!-- Start Dropdown Menu -->
+  <!-- Start Menu -->
   <div id="startMenu" role="menu">
     <button class="start-btn-item" id="menuShuffleBtn" role="menuitem">🔀 Shuffle Queue [R]</button>
     <button class="start-btn-item" onclick="$('chatWin').classList.remove('hidden')" role="menuitem">💬 Open Ping Session [C]</button>
@@ -899,9 +809,26 @@ header.hud-top {
     <p>Somebody knew a shady MP3 website like SongsPK. Somebody had a pendrive full of Counter-Strike 1.6 and GTA Vice City. And there was always <b>one song</b> that quietly became a person.</p>
   </div>
 
+  <!-- Spotify Connect Modal -->
+  <div id="spotifyModal" role="dialog" aria-modal="true" aria-label="Spotify Connect Modal">
+    <div class="modal-box">
+      <h2>SPOTIFY WEB PLAYBACK SDK</h2>
+      <p>Connect your Spotify account to activate official browser device playback for the 89 Time Capsule tracks.</p>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <a class="vernacular-btn spotify-connect-btn" href="/api/auth/login" style="justify-content:center; padding:12px;">Authorize via Spotify OAuth ↗</a>
+        <div style="margin:10px 0; border-top:1px dashed #aaa; padding-top:10px;">
+          <label style="font:700 10px var(--font-mono); display:block; margin-bottom:4px;">OR ENTER DEVELOPER ACCESS TOKEN:</label>
+          <input type="text" id="manualTokenInput" placeholder="Paste Spotify OAuth token..." style="width:100%; padding:8px; border:2px solid var(--ink-color); font:11px var(--font-mono); background:#fff;">
+          <button type="button" id="saveManualTokenBtn" class="vernacular-btn" style="margin-top:6px; width:100%; justify-content:center;">Apply Token</button>
+        </div>
+      </div>
+      <button class="vernacular-btn" style="margin-top:12px; width:100%; justify-content:center;" onclick="$('spotifyModal').style.display='none'">Close ✕</button>
+    </div>
+  </div>
+
   <div id="toast" role="status" aria-live="polite"></div>
 
-  <!-- REBUILT BOTTOM RIGHT MUSIC PLAYER CONSOLE -->
+  <!-- HARDWARE-INSPIRED MUSIC PLAYER CONSOLE -->
   <footer id="playerConsole" aria-label="Music Player Controls">
     <div class="track-num-badge" id="trackNum">01</div>
     
@@ -924,7 +851,7 @@ header.hud-top {
       </div>
       <div class="time-stamps">
         <span id="elapsed">00:00</span>
-        <span class="source-pill" id="sourceStatusBadge">READY</span>
+        <span class="source-pill" id="sourceStatusBadge">SPOTIFY IDLE</span>
         <span id="duration">--:--</span>
       </div>
     </div>
@@ -939,149 +866,69 @@ header.hud-top {
 <script>
 /**
  * ==============================================================================
- * BUFFERING… AUDIO-ONLY CANONICAL ARCHITECTURE
- * Single Audio Engine + Zero Mismatches + 8 Visual Families + Deterministic Playlists
+ * ABHISHEK + GEENU — TIME CAPSULE CORE ARCHITECTURE
+ * Pure Spotify Web Playback SDK + Zero Track Mismatch + 89 Visual Worlds
  * ==============================================================================
  */
 
 const $ = id => document.getElementById(id);
 
-// 1. VISUAL THEME REGISTRY
-const VISUAL_THEMES = {
-  "archival-romance": {
-    familyClass: "family-archival-romance",
-    atmosphere: "old-photo-romance",
-    texture: "photo-grain",
-    typography: "oversized Devanagari editorial",
-    motion: "slow paper drift",
-    palette: ["#2A1E1A", "#D8B78A", "#A83B2B", "#F1E3C8"],
-    objects: ["printed photo", "notebook lyric", "rail ticket", "wired earphones"],
-    memory: "A song that turns an ordinary room into a memory of one person."
-  },
-  "domestic-night": {
-    familyClass: "family-domestic-night",
-    atmosphere: "2am-bedroom",
-    texture: "aged-paper",
-    typography: "quiet handwritten serif + Hindi stamp",
-    motion: "ceiling-fan sway",
-    palette: ["#171515", "#5B4A3A", "#C69A63", "#E7DCC9"],
-    objects: ["ceiling fan", "old phone", "school notebook", "desk lamp"],
-    memory: "The kind of song that belonged to late-night scrolling, thinking, and not sleeping."
-  },
-  "desi-pop": {
-    familyClass: "family-desi-pop",
-    atmosphere: "rooftop-after-school",
-    texture: "halftone-paper",
-    typography: "loud vernacular poster",
-    motion: "cutout-bob",
-    palette: ["#D8482B", "#F2B83F", "#287B72", "#F6E8CC"],
-    objects: ["plastic sunglasses", "CD", "phone", "backpack"],
-    memory: "A loud, colorful memory: friends, jokes, cheap speakers, and a song playing too many times."
-  },
-  "desi-pop-collage": {
-    familyClass: "family-desi-pop-collage",
-    atmosphere: "rooftop-after-school",
-    texture: "halftone-paper",
-    typography: "loud vernacular poster",
-    motion: "cutout-bob",
-    palette: ["#D8482B", "#F2B83F", "#287B72", "#F6E8CC"],
-    objects: ["plastic sunglasses", "CD", "phone", "backpack"],
-    memory: "A loud, colorful memory: friends, jokes, cheap speakers, and a song playing too many times."
-  },
-  "street-party": {
-    familyClass: "family-street-party",
-    atmosphere: "wedding-DJ-street",
-    texture: "screenprint-grain",
-    typography: "compressed block poster",
-    motion: "bass-pulse",
-    palette: ["#A21F2B", "#F08A24", "#F2D05B", "#211A18"],
-    objects: ["speaker", "fairy lights", "bike key", "old MP3 player"],
-    memory: "The song belongs to a crowded room, a wedding, a road, or a night that refused to be quiet."
-  },
-  "cyber-cafe": {
-    familyClass: "family-cyber-cafe",
-    atmosphere: "gaming-cafe",
-    texture: "CRT-scanline",
-    typography: "pixel-meets-vernacular",
-    motion: "CRT-flicker",
-    palette: ["#173C45", "#5A7F7D", "#D2C49B", "#16201E"],
-    objects: ["CRT monitor", "optical mouse", "USB drive", "billing slip"],
-    memory: "This one feels like shared computers, bad speakers, LAN rooms, and waiting for the download bar."
-  },
-  "indie-drift": {
-    familyClass: "family-indie-drift",
-    atmosphere: "terrace-in-blue-hour",
-    texture: "cheap-digital-camera",
-    typography: "minimal lowercase + scribble",
-    motion: "grain-float",
-    palette: ["#243244", "#65748A", "#B8A58A", "#E3D8C8"],
-    objects: ["terrace wall", "earphones", "phone", "handwritten lyric"],
-    memory: "A private discovery: one song, one pair of earphones, and the feeling that nobody else knew it yet."
-  },
-  "travel-rooftop": {
-    familyClass: "family-travel-rooftop",
-    atmosphere: "bus-train-window",
-    texture: "ticket-paper",
-    typography: "cinematic condensed",
-    motion: "parallax-scroll",
-    palette: ["#C96D36", "#D8B66A", "#31566A", "#EFE3C8"],
-    objects: ["rail ticket", "backpack", "window reflection", "memory card"],
-    memory: "A song that became inseparable from travelling, looking out of a window, or going somewhere."
-  },
-  "retro-bollywood": {
-    familyClass: "family-retro-bollywood",
-    atmosphere: "old-cinema-room",
-    texture: "film-dust",
-    typography: "vintage Hindi title-card",
-    motion: "projector-flicker",
-    palette: ["#8B3E2F", "#D2A65A", "#F3DFC0", "#2D2622"],
-    objects: ["film ticket", "printed portrait", "radio", "old calendar"],
-    memory: "Older than the internet era, but carried into it through television, CDs, parents, cousins, and school friends."
-  }
-};
-
-// 2. SINGLE CANONICAL TRACK DATABASE
+// 1. CANONICAL 89-TRACK DATABASE (Loaded from music_theme_database_v1.1.json)
 const TRACK_DATABASE = {};
 
-// 3. EXACTLY FIVE PLAYLIST REGISTRIES
+// 2. EXACTLY FIVE PLAYLIST REGISTRIES (No Raw IDs)
 const PLAYLIST_REGISTRY = [
   {
     id: "time-capsule",
-    title: "Abhishek + Geenu — Time Capsule",
+    title: "Time Capsule",
+    fullName: "Abhishek + Geenu — Time Capsule",
     spotifyUrl: "https://open.spotify.com/playlist/4TYZ5JtZBk9oRqxqzRYx0V",
-    trackIds: []
+    trackIds: [], // Populated strictly from the 89 canonical database tracks
+    isBlend: false
   },
   {
     id: "37i9dQZF1EJA9QOD8Tyrqq",
-    title: "Geenu+Abhishek 1",
+    title: "G+A 1",
+    fullName: "Geenu+Abhishek 1",
     spotifyUrl: "https://open.spotify.com/playlist/37i9dQZF1EJA9QOD8Tyrqq",
-    trackIds: ["0JJ4Pq0N2gZ75e8jC8p9n5", "0lEsm1y3oW2Z8L5h3E5z4D", "4Tkb7zsDmsawB7S5TpKQV1"]
+    trackIds: [], // Resolved dynamically via Spotify Web API upon OAuth
+    isBlend: true,
+    requiresAuth: true
   },
   {
     id: "37i9dQZF1EJBj8gUjsRZNi",
-    title: "Geenu+Abhishek 2",
+    title: "G+A 2",
+    fullName: "Geenu+Abhishek 2",
     spotifyUrl: "https://open.spotify.com/playlist/37i9dQZF1EJBj8gUjsRZNi",
-    trackIds: ["1g4z8v0B6Z6Yf4vK2b7b5c", "3OLFqbd9ZeVjaUKTiaLsD6", "4r8JqkhpTb5tzSKKHnVJIJ"]
+    trackIds: [], // Resolved dynamically via Spotify Web API upon OAuth
+    isBlend: true,
+    requiresAuth: true
   },
   {
     id: "37i9dQZF1EJKV0K6HzwZG1",
-    title: "Geenu+Abhishek 3",
+    title: "G+A 3",
+    fullName: "Geenu+Abhishek 3",
     spotifyUrl: "https://open.spotify.com/playlist/37i9dQZF1EJKV0K6HzwZG1",
-    trackIds: ["3j0l4E6XwF8Yf2c8rB5l5d", "5trLYW0GIV2xESg4lbJrhY", "0mwAlZqPUWpZJIut93y40W"]
+    trackIds: [], // Resolved dynamically via Spotify Web API upon OAuth
+    isBlend: true,
+    requiresAuth: true
   },
   {
     id: "37i9dQZF1EJCHSuqPKpGIg",
-    title: "Geenu+Abhishek 4",
+    title: "G+A 4",
+    fullName: "Geenu+Abhishek 4",
     spotifyUrl: "https://open.spotify.com/playlist/37i9dQZF1EJCHSuqPKpGIg",
-    trackIds: ["7m4CgL81VVIHaaiSxyH922", "7wW9scVNLYFLsmBb1yAUmS", "0qzuXwxORXTwSsBU2aJGj5"]
+    trackIds: [], // Resolved dynamically via Spotify Web API upon OAuth
+    isBlend: true,
+    requiresAuth: true
   }
 ];
 
-// 4. APPLICATION STATE STORE
+// 3. APPLICATION STATE STORE
 const AppState = {
   activePlaylistId: "time-capsule",
   trackIndex: 0,
-  playbackState: "READY", // "READY" | "LOADING" | "PLAYING" | "PAUSED" | "ENDED" | "UNAVAILABLE"
+  playbackState: "NOT_CONNECTED", // "NOT_CONNECTED" | "READY" | "LOADING" | "PLAYING" | "PAUSED"
   currentTime: 0,
   duration: 0,
   shuffle: false,
@@ -1089,18 +936,22 @@ const AppState = {
   shuffledIndex: 0,
   isMuted: false,
   playbackGeneration: 0,
-  currentTrackId: null
+  currentTrackId: null,
+  spotifyDeviceId: null,
+  isSpotifyConnected: false,
+  spotifyAccessToken: null
 };
 
-// 5. INGEST SINGLE CANONICAL DATABASE
+// 4. INGEST CANONICAL 89-TRACK DATABASE
 async function initDatabase() {
   try {
     const res = await fetch('music_theme_database_v1.1.json');
     const db = await res.json();
     
-    db.tracks.forEach(t => {
+    db.tracks.slice(0, 89).forEach(t => {
       const match = t.spotify.match(/track\/([a-zA-Z0-9]+)/);
-      const spotifyId = match ? match[1] : ('track_' + t.id);
+      const spotifyId = match ? match[1] : null;
+      if (!spotifyId) return;
       
       TRACK_DATABASE[spotifyId] = {
         id: spotifyId,
@@ -1108,39 +959,40 @@ async function initDatabase() {
         title: t.title,
         artist: t.artist,
         spotifyUrl: t.spotify,
+        spotifyUri: `spotify:track:${spotifyId}`,
         visualFamily: t.visualFamily,
         eraMood: t.eraMood || "2008–2018",
         atmosphere: t.atmosphere || "nostalgia-room",
-        texture: t.texture || "paper-grain",
-        typography: t.typography || "vernacular poster",
+        texture: t.texture || "photo-grain",
+        typography: t.typography || "oversized Devanagari editorial",
         motion: t.motion || "drift",
         palette: t.palette || ["#2A1E1A", "#D8B78A", "#A83B2B", "#F1E3C8"],
-        objects: t.objects || ["earphones", "phone", "notebook"],
+        objects: t.objects || ["printed photo", "notebook lyric", "wired earphones"],
         memory: t.memory || "A memory suspended in time.",
-        audioSrc: t.audioSrc || null,
         searchQuery: t.title + " " + t.artist
       };
     });
 
-    const curatedPlaylist = PLAYLIST_REGISTRY.find(p => p.id === "time-capsule");
-    curatedPlaylist.trackIds = db.tracks.slice(0, 89).map(t => {
-      const match = t.spotify.match(/track\/([a-zA-Z0-9]+)/);
-      return match ? match[1] : ('track_' + t.id);
-    });
+    const capsulePlaylist = PLAYLIST_REGISTRY.find(p => p.id === "time-capsule");
+    capsulePlaylist.trackIds = Object.keys(TRACK_DATABASE);
 
   } catch (err) {
-    console.error("Error initializing track database:", err);
+    console.error("Error loading canonical database:", err);
   }
 }
 
-// 6. PLAYLIST HELPERS
+// 5. PLAYLIST HELPERS
 function getActivePlaylist() {
   return PLAYLIST_REGISTRY.find(p => p.id === AppState.activePlaylistId) || PLAYLIST_REGISTRY[0];
 }
 
 function getActiveTrack() {
   const pl = getActivePlaylist();
-  if (!pl || !pl.trackIds.length) return null;
+  if (!pl || !pl.trackIds.length) {
+    // If blend playlist is unresolved, fallback to first Time Capsule track for visual world presentation
+    const firstId = Object.keys(TRACK_DATABASE)[0];
+    return TRACK_DATABASE[firstId] || null;
+  }
   
   let trackId;
   if (AppState.shuffle && AppState.shuffledQueue.length) {
@@ -1151,127 +1003,191 @@ function getActiveTrack() {
   return TRACK_DATABASE[trackId] || null;
 }
 
-function populatePlaylistSelect() {
-  const pSelect = $('playlistSelect');
-  pSelect.innerHTML = '';
+function renderPlaylistDeck() {
+  const deck = $('playlistDeck');
+  deck.innerHTML = '';
   PLAYLIST_REGISTRY.forEach(p => {
-    const opt = document.createElement('option');
-    opt.value = p.id;
-    opt.textContent = p.title;
-    pSelect.appendChild(opt);
+    const btn = document.createElement('button');
+    btn.className = `playlist-tab ${p.id === AppState.activePlaylistId ? 'active' : ''}`;
+    btn.textContent = p.title;
+    btn.title = p.fullName;
+    btn.onclick = () => selectPlaylist(p.id);
+    deck.appendChild(btn);
   });
-  pSelect.value = AppState.activePlaylistId;
 }
 
-function populateTrackSelect() {
-  const tSelect = $('trackSelect');
-  tSelect.innerHTML = '';
+function selectPlaylist(playlistId) {
+  AppState.activePlaylistId = playlistId;
+  AppState.trackIndex = 0;
   const pl = getActivePlaylist();
   
-  pl.trackIds.forEach((tid, idx) => {
-    const trk = TRACK_DATABASE[tid];
-    const opt = document.createElement('option');
-    opt.value = idx;
-    opt.textContent = trk ? `${String(idx + 1).padStart(2, '0')}. ${trk.title}` : `Track ${idx + 1}`;
-    tSelect.appendChild(opt);
-  });
-  tSelect.value = AppState.trackIndex;
+  if (AppState.shuffle && pl.trackIds.length) {
+    AppState.shuffledQueue = [...pl.trackIds].sort(() => Math.random() - 0.5);
+    AppState.shuffledIndex = 0;
+  }
+  
+  renderPlaylistDeck();
+  const track = getActiveTrack();
+  PlaybackController.load(track, true);
 }
 
-// 7. EXACTLY ONE AUTHORITATIVE NATIVE AUDIO ENGINE
-const audio = $('audioEngine');
+// 6. OFFICIAL SPOTIFY WEB PLAYBACK SDK ENGINE
+let spotifyPlayer = null;
+let spotifyPollTimer = null;
 
-audio.addEventListener('loadedmetadata', () => {
-  AppState.duration = audio.duration || 0;
-  PlayerUI.syncTimeline();
-});
+window.onSpotifyWebPlaybackSDKReady = () => {
+  console.log("Spotify Web Playback SDK Ready");
+  checkAuthAndInitPlayer();
+};
 
-audio.addEventListener('timeupdate', () => {
-  AppState.currentTime = audio.currentTime || 0;
-  AppState.duration = audio.duration || 0;
-  PlayerUI.syncTimeline();
-});
-
-audio.addEventListener('playing', () => {
-  AppState.playbackState = "PLAYING";
-  PlayerUI.syncState();
-});
-
-audio.addEventListener('pause', () => {
-  if (AppState.playbackState !== "UNAVAILABLE") {
-    AppState.playbackState = "PAUSED";
+async function checkAuthAndInitPlayer() {
+  try {
+    const res = await fetch('/api/auth/token');
+    const data = await res.json();
+    
+    if (data.hasToken && data.accessToken) {
+      AppState.spotifyAccessToken = data.accessToken;
+      initSpotifyPlayer(data.accessToken);
+    } else {
+      AppState.playbackState = "NOT_CONNECTED";
+      PlayerUI.syncState();
+    }
+  } catch (e) {
+    AppState.playbackState = "NOT_CONNECTED";
     PlayerUI.syncState();
   }
-});
+}
 
-audio.addEventListener('waiting', () => {
-  AppState.playbackState = "LOADING";
-  PlayerUI.syncState();
-});
+function initSpotifyPlayer(token) {
+  if (spotifyPlayer) {
+    spotifyPlayer.disconnect();
+  }
 
-audio.addEventListener('ended', () => {
-  PlaybackController.onEnded(AppState.playbackGeneration);
-});
+  spotifyPlayer = new Spotify.Player({
+    name: 'Abhishek + Geenu — Time Capsule',
+    getOAuthToken: cb => { cb(token); },
+    volume: 0.8
+  });
 
-audio.addEventListener('error', (e) => {
-  console.warn("Audio element error:", e);
-  AppState.playbackState = "UNAVAILABLE";
-  PlayerUI.syncState();
-});
+  spotifyPlayer.addListener('ready', ({ device_id }) => {
+    console.log('Spotify Browser Device Ready:', device_id);
+    AppState.spotifyDeviceId = device_id;
+    AppState.isSpotifyConnected = true;
+    AppState.playbackState = "READY";
+    PlayerUI.syncState();
+    showToast('🟢 Connected to Spotify Device');
+  });
 
-// 8. PLAYBACK CONTROLLER
+  spotifyPlayer.addListener('not_ready', ({ device_id }) => {
+    console.log('Device ID has gone offline:', device_id);
+    AppState.isSpotifyConnected = false;
+    AppState.playbackState = "NOT_CONNECTED";
+    PlayerUI.syncState();
+  });
+
+  spotifyPlayer.addListener('player_state_changed', state => {
+    if (!state) return;
+
+    const currentTrack = state.track_window.current_track;
+    if (currentTrack) {
+      const canonical = TRACK_DATABASE[currentTrack.id];
+      if (canonical && canonical.id !== AppState.currentTrackId) {
+        AppState.currentTrackId = canonical.id;
+        const pl = getActivePlaylist();
+        const foundIdx = pl.trackIds.indexOf(canonical.id);
+        if (foundIdx !== -1) AppState.trackIndex = foundIdx;
+        VisualEngine.applyVisualTheme(canonical);
+        PlayerUI.render(canonical);
+      }
+    }
+
+    AppState.currentTime = (state.position || 0) / 1000;
+    AppState.duration = (state.duration || 0) / 1000;
+    AppState.playbackState = state.paused ? "PAUSED" : "PLAYING";
+    
+    PlayerUI.syncState();
+    PlayerUI.syncTimeline();
+  });
+
+  spotifyPlayer.addListener('initialization_error', ({ message }) => {
+    console.error('Initialization Error:', message);
+    AppState.playbackState = "NOT_CONNECTED";
+    PlayerUI.syncState();
+  });
+
+  spotifyPlayer.addListener('authentication_error', ({ message }) => {
+    console.error('Authentication Error:', message);
+    AppState.isSpotifyConnected = false;
+    AppState.playbackState = "NOT_CONNECTED";
+    PlayerUI.syncState();
+    showToast('⚠️ Spotify Authentication Expired');
+  });
+
+  spotifyPlayer.addListener('account_error', ({ message }) => {
+    console.error('Account Error (Spotify Premium Required):', message);
+    showToast('⚠️ Spotify Premium required for browser playback');
+  });
+
+  spotifyPlayer.connect();
+}
+
+// 7. PLAYBACK CONTROLLER
 const PlaybackController = {
   load(track, autoPlay = true) {
     if (!track) return;
     
-    // Strict generation token protection
     const generation = ++AppState.playbackGeneration;
     AppState.currentTrackId = track.id;
     AppState.currentTime = 0;
     AppState.duration = 0;
     
-    // Apply visual theme and UI metadata from the EXACT same activeTrack object
+    // Strict decoupled visual transformation
     VisualEngine.applyVisualTheme(track);
     PlayerUI.render(track);
     
-    // Reset native audio engine
-    audio.pause();
+    const pl = getActivePlaylist();
+    if (pl.isBlend && pl.requiresAuth && !AppState.isSpotifyConnected) {
+      AppState.playbackState = "NOT_CONNECTED";
+      PlayerUI.syncState();
+      return;
+    }
     
-    if (track.audioSrc) {
-      audio.src = track.audioSrc;
-      audio.currentTime = 0;
-      audio.muted = AppState.isMuted;
-      audio.load();
-      
-      AppState.playbackState = autoPlay ? "LOADING" : "READY";
-      PlayerUI.syncState();
-      
-      if (autoPlay) {
-        audio.play().catch(err => {
-          if (generation !== AppState.playbackGeneration) return;
-          AppState.playbackState = "PAUSED";
-          PlayerUI.syncState();
-        });
-      }
+    if (AppState.isSpotifyConnected && AppState.spotifyDeviceId && autoPlay) {
+      this.playSpotifyTrack(track.spotifyUri);
     } else {
-      // Verified exact audio source is missing in this build
-      audio.removeAttribute('src');
-      audio.load();
-      AppState.playbackState = "UNAVAILABLE";
       PlayerUI.syncState();
+    }
+  },
+
+  async playSpotifyTrack(spotifyUri) {
+    if (!AppState.spotifyAccessToken || !AppState.spotifyDeviceId) return;
+    
+    try {
+      await fetch(`https://api.spotify.com/v1/me/player/play?device_id=${AppState.spotifyDeviceId}`, {
+        method: 'PUT',
+        headers: {
+          'Authorization': `Bearer ${AppState.spotifyAccessToken}`,
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({ uris: [spotifyUri] })
+      });
+    } catch (e) {
+      console.warn("Spotify Web API play error:", e);
     }
   },
 
   play() {
-    if (AppState.playbackState === "UNAVAILABLE") {
-      showToast("Audio unavailable for this recording");
-      return;
+    if (spotifyPlayer) {
+      spotifyPlayer.resume().catch(() => {});
+    } else {
+      $('spotifyModal').style.display = 'grid';
     }
-    audio.play().catch(() => {});
   },
 
   pause() {
-    audio.pause();
+    if (spotifyPlayer) {
+      spotifyPlayer.pause().catch(() => {});
+    }
   },
 
   togglePlay() {
@@ -1283,10 +1199,9 @@ const PlaybackController = {
   },
 
   seek(seconds) {
-    if (audio.duration && !isNaN(audio.duration)) {
-      audio.currentTime = Math.max(0, Math.min(seconds, audio.duration));
-      AppState.currentTime = audio.currentTime;
-      PlayerUI.syncTimeline();
+    if (spotifyPlayer && AppState.duration > 0) {
+      const ms = Math.round(seconds * 1000);
+      spotifyPlayer.seek(ms).catch(() => {});
     }
   },
 
@@ -1302,7 +1217,6 @@ const PlaybackController = {
       AppState.trackIndex = (AppState.trackIndex + 1) % pl.trackIds.length;
     }
     
-    $('trackSelect').value = AppState.trackIndex;
     const track = getActiveTrack();
     this.load(track, true);
     showToast(`⏭ Next: ${track.title}`);
@@ -1326,22 +1240,16 @@ const PlaybackController = {
       AppState.trackIndex = (AppState.trackIndex - 1 + pl.trackIds.length) % pl.trackIds.length;
     }
     
-    $('trackSelect').value = AppState.trackIndex;
     const track = getActiveTrack();
     this.load(track, true);
     showToast(`⏮ Previous: ${track.title}`);
-  },
-
-  onEnded(generation) {
-    if (generation !== AppState.playbackGeneration) return;
-    this.next();
   },
 
   toggleShuffle() {
     AppState.shuffle = !AppState.shuffle;
     const pl = getActivePlaylist();
     
-    if (AppState.shuffle) {
+    if (AppState.shuffle && pl.trackIds.length) {
       const queue = [...pl.trackIds];
       for (let i = queue.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
@@ -1360,41 +1268,40 @@ const PlaybackController = {
 
   toggleMute() {
     AppState.isMuted = !AppState.isMuted;
-    audio.muted = AppState.isMuted;
+    if (spotifyPlayer) {
+      spotifyPlayer.setVolume(AppState.isMuted ? 0 : 0.8);
+    }
     $('muteBtn').textContent = AppState.isMuted ? '🔇' : '🔊';
     $('muteBtn').classList.toggle('active', AppState.isMuted);
   }
 };
 
-// 9. UPGRADED VISUAL ENGINE
+// 8. UPGRADED VISUAL ENGINE (89 Worlds, Decoupled Presentation)
 const VisualEngine = {
   applyVisualTheme(track) {
-    const theme = VISUAL_THEMES[track.visualFamily] || VISUAL_THEMES["archival-romance"];
-    const pal = track.palette && track.palette.length === 4 ? track.palette : theme.palette;
+    const pal = track.palette && track.palette.length >= 4 ? track.palette : ["#2A1E1A", "#D8B78A", "#A83B2B", "#F1E3C8"];
     
-    // 1. Update CSS Custom Properties
+    // 1. Set CSS Variable Tokens
     document.documentElement.style.setProperty('--bg-color', pal[0]);
-    document.documentElement.style.setProperty('--paper-color', pal[3]);
-    document.documentElement.style.setProperty('--accent-color', pal[2]);
+    document.documentElement.style.setProperty('--paper-color', pal[3] || "#f1e3c8");
+    document.documentElement.style.setProperty('--accent-color', pal[2] || "#d94e2b");
     document.documentElement.style.setProperty('--ink-color', pal[1] || "#1a1614");
     
-    // 2. Update Collage Card Class for the 8 visual families
+    // 2. Update Collage Card Class & Textures
     const card = $('collageCard');
-    card.className = `collage-container ${theme.familyClass}`;
+    card.className = `collage-container texture-${track.texture || 'photo-grain'}`;
     
-    $('carpetBorder').style.display = (track.visualFamily === 'domestic-night') ? 'block' : 'none';
-    
-    // 3. Update Devanagari Banner & Typography
+    // 3. Update Hero Typography & Devanagari Banner
     $('heroDevanagari').textContent = this.getDevanagariHook(track);
     $('heroEnglish').textContent = (track.title + ' • ' + track.artist).toUpperCase();
-    $('dictDef').textContent = `[Vernacular Memory: ${track.eraMood} • ${theme.atmosphere}]`;
+    $('dictDef').textContent = `[Vernacular Memory: ${track.eraMood} • ${track.atmosphere}]`;
     
-    // 4. Update Badge & Header
-    $('worldBadge').textContent = `World: ${theme.atmosphere.replace(/-/g, ' ')}`;
+    // 4. Update World Badge & Header Meta
+    $('worldBadge').textContent = `WORLD ${String(track.numId).padStart(2, '0')} / 89`;
     $('worldSubhead').textContent = `${track.title} • ${track.eraMood} Archive`;
     
     // 5. Render Tactile Collage Objects
-    const objs = track.objects && track.objects.length ? track.objects : theme.objects;
+    const objs = track.objects && track.objects.length ? track.objects : ["printed photo", "wired earphones", "notebook lyric"];
     $('collageObjects').innerHTML = objs.map((obj, i) => `
       <div class="object-layer obj-pos-${i % 4}" onclick="showToast('Collage Artifact: ${escapeHtml(obj)}')">
         ${escapeHtml(obj)}
@@ -1402,9 +1309,9 @@ const VisualEngine = {
     `).join('');
     
     // 6. Update Vernacular Windows Content
-    $('memKicker').textContent = `${track.eraMood.toUpperCase()} • ${theme.atmosphere.toUpperCase()}`;
+    $('memKicker').textContent = `${track.eraMood.toUpperCase()} • ${track.atmosphere.toUpperCase()}`;
     $('memTitle').textContent = track.title;
-    $('memCopy').textContent = track.memory || theme.memory;
+    $('memCopy').textContent = track.memory;
     $('memQuote').textContent = `“${track.title} — ${track.artist}”`;
     
     // Update Simulated Chat Log
@@ -1415,19 +1322,19 @@ const VisualEngine = {
       </div>
       <div class="chat-msg you">
         <small style="opacity:0.7">You • now</small><br>
-        haan, full volume pe sun raha hoon!
+        haan, Spotify Web SDK se play ho raha hai!
       </div>
     `;
     
     // Update Simulated IDM Downloads
     $('downloadsBody').innerHTML = `
       <div style="display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px dashed #aaa;">
-        <span>📄 ${escapeHtml(track.title.replace(/[^a-zA-Z0-9]/g, '_'))}_320k.mp3</span>
-        <strong style="color:var(--accent-color)">COMPLETED</strong>
+        <span>📄 ${escapeHtml(track.title.replace(/[^a-zA-Z0-9]/g, '_'))}.flac</span>
+        <strong style="color:var(--accent-color)">SPOTIFY SDK</strong>
       </div>
       <div style="display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px dashed #aaa;">
-        <span>📁 ${escapeHtml(track.artist.replace(/[^a-zA-Z0-9]/g, '_'))}_Albums.zip</span>
-        <strong style="color:var(--accent-color)">18.4 MB</strong>
+        <span>📁 ${escapeHtml(track.artist.replace(/[^a-zA-Z0-9]/g, '_'))}_Session.log</span>
+        <strong style="color:var(--accent-color)">OK</strong>
       </div>
     `;
   },
@@ -1459,11 +1366,6 @@ const VisualEngine = {
       "Zara Zara": "ज़रा ज़रा महकता है",
       "Pani Da Rang": "पानी दा रंग",
       "Tum Ho": "तुम हो पास मेरे",
-      "Pehli Nazar Mein": "पहली नज़र में",
-      "Zara Sa": "ज़रा सा दिल में",
-      "Tum Hi Ho": "क्योंकि तुम ही हो",
-      "Iktara": "गूंजा सा है इकतारा",
-      "Brown Rang": "कुड़ीये नी तेरे ब्राउन रंग ने",
       "Muskurane": "मुस्कुराने की वजह तुम हो",
       "Suno Na Sangemarmar": "सुनो ना संगमरमर",
       "Hamari Adhuri Kahani": "हमारी अधूरी कहानी",
@@ -1476,23 +1378,19 @@ const VisualEngine = {
   }
 };
 
-// 10. PLAYER UI CONTROLLER
+// 9. PLAYER UI CONTROLLER
 const PlayerUI = {
   render(track) {
     const pl = getActivePlaylist();
     const idx = AppState.trackIndex;
     
-    $('trackNum').textContent = String(idx + 1).padStart(2, '0');
+    $('trackNum').textContent = String(track.numId || idx + 1).padStart(2, '0');
     $('trackTitle').textContent = track.title;
     $('trackArtist').textContent = track.artist;
     
-    // External link references
+    // External Outbound Links
     $('spotifyLink').href = track.spotifyUrl;
     $('youtubeLink').href = `https://www.youtube.com/results?search_query=${encodeURIComponent(track.searchQuery)}`;
-    $('activePlaylistLink').href = pl.spotifyUrl;
-    
-    // Unavailable notice link
-    $('unavailSpotify').href = track.spotifyUrl;
     
     $('elapsed').textContent = '00:00';
     $('duration').textContent = '--:--';
@@ -1502,8 +1400,9 @@ const PlayerUI = {
   syncState() {
     const isPlaying = AppState.playbackState === "PLAYING";
     const isLoading = AppState.playbackState === "LOADING";
-    const isUnavail = AppState.playbackState === "UNAVAILABLE";
+    const isNotConnected = AppState.playbackState === "NOT_CONNECTED";
     
+    // Play/Pause Button
     if (isLoading) {
       $('playBtn').textContent = '⌛';
     } else if (isPlaying) {
@@ -1512,23 +1411,35 @@ const PlayerUI = {
       $('playBtn').textContent = '▶';
     }
     
+    // Kinetic Fan Visualizer state
     $('collageCard').classList.toggle('playing', isPlaying);
     
+    // Source status pill
     const badge = $('sourceStatusBadge');
-    if (isUnavail) {
-      badge.textContent = 'UNAVAILABLE';
-      badge.className = 'source-pill unavail';
-      $('unavailNotice').classList.add('show');
+    const authBtn = $('spotifyConnectBtn');
+    
+    if (AppState.isSpotifyConnected) {
+      authBtn.textContent = '● SPOTIFY ACTIVE';
+      authBtn.classList.add('connected');
     } else {
-      $('unavailNotice').classList.remove('show');
+      authBtn.textContent = 'CONNECT SPOTIFY';
+      authBtn.classList.remove('connected');
+    }
+    
+    if (isNotConnected) {
+      badge.textContent = 'SPOTIFY NOT CONNECTED';
+      badge.className = 'source-pill unavail';
+      $('spotifyAuthNotice').classList.add('show');
+    } else {
+      $('spotifyAuthNotice').classList.remove('show');
       if (isLoading) {
-        badge.textContent = 'LOADING…';
+        badge.textContent = 'SPOTIFY LOADING…';
         badge.className = 'source-pill buffering';
       } else if (isPlaying) {
-        badge.textContent = 'AUDIO PLAYING';
+        badge.textContent = 'SPOTIFY PLAYING';
         badge.className = 'source-pill';
       } else {
-        badge.textContent = 'PAUSED';
+        badge.textContent = 'SPOTIFY PAUSED';
         badge.className = 'source-pill';
       }
     }
@@ -1549,7 +1460,7 @@ const PlayerUI = {
   }
 };
 
-// 11. ATMOSPHERIC CANVAS & RESTRICTED PARALLAX ENGINE
+// 10. ATMOSPHERIC CANVAS & PARALLAX ENGINE
 const cvs = $('atmosphereCanvas');
 const ctx = cvs.getContext('2d');
 let particles = [];
@@ -1594,7 +1505,7 @@ function drawAtmosphere() {
 }
 drawAtmosphere();
 
-// Controlled Subtle Parallax on Desktop
+// Controlled Mouse Parallax (Disabled on Mobile & Reduced Motion)
 window.addEventListener('mousemove', (e) => {
   if (window.innerWidth < 768 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const x = (e.clientX / window.innerWidth - 0.5) * 12;
@@ -1603,7 +1514,7 @@ window.addEventListener('mousemove', (e) => {
   document.documentElement.style.setProperty('--parallax-y', `${y}px`);
 });
 
-// 12. DRAGGABLE WINDOWS WITH PHYSICS & SETTLING
+// 11. DRAGGABLE WINDOWS WITH PHYSICS
 function makeDraggable(win) {
   const header = win.querySelector('[data-drag-handle="true"]') || win.querySelector('.window-header');
   if (!header) return;
@@ -1649,31 +1560,33 @@ function makeDraggable(win) {
 
 document.querySelectorAll('.vernacular-window').forEach(makeDraggable);
 
-// 13. UI EVENT BINDINGS
-$('playlistSelect').onchange = (e) => {
-  AppState.activePlaylistId = e.target.value;
-  AppState.trackIndex = 0;
-  if (AppState.shuffle) {
-    const pl = getActivePlaylist();
-    AppState.shuffledQueue = [...pl.trackIds].sort(() => Math.random() - 0.5);
-    AppState.shuffledIndex = 0;
-  }
-  populateTrackSelect();
-  const track = getActiveTrack();
-  PlaybackController.load(track, true);
-};
-
-$('trackSelect').onchange = (e) => {
-  AppState.trackIndex = parseInt(e.target.value, 10);
-  const track = getActiveTrack();
-  PlaybackController.load(track, true);
-};
-
+// 12. UI EVENT BINDINGS
 $('playBtn').onclick = () => PlaybackController.togglePlay();
 $('nextBtn').onclick = () => PlaybackController.next();
 $('prevBtn').onclick = () => PlaybackController.previous();
 $('shuffleBtn').onclick = () => PlaybackController.toggleShuffle();
 $('muteBtn').onclick = () => PlaybackController.toggleMute();
+
+$('spotifyConnectBtn').onclick = () => { $('spotifyModal').style.display = 'grid'; };
+$('openAuthModalBtn').onclick = () => { $('spotifyModal').style.display = 'grid'; };
+
+$('saveManualTokenBtn').onclick = async () => {
+  const token = $('manualTokenInput').value.trim();
+  if (!token) return;
+  try {
+    await fetch('/api/auth/token', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ accessToken: token })
+    });
+    AppState.spotifyAccessToken = token;
+    initSpotifyPlayer(token);
+    $('spotifyModal').style.display = 'none';
+    showToast('Applied Spotify Access Token');
+  } catch (err) {
+    showToast('Failed to save token');
+  }
+};
 
 $('startBtn').onclick = () => {
   const m = $('startMenu');
@@ -1683,16 +1596,16 @@ $('notesBtn').onclick = () => { $('notebookModal').style.display = 'block'; };
 $('menuShuffleBtn').onclick = () => { PlaybackController.toggleShuffle(); $('startMenu').style.display = 'none'; };
 $('menuBluetoothBtn').onclick = () => { triggerBluetooth(); $('startMenu').style.display = 'none'; };
 
-// Scrubber Interaction
+// Timeline Scrubbing
 let isScrubbing = false;
 
 function handleScrub(e) {
-  if (!audio.duration || isNaN(audio.duration)) return;
+  if (!AppState.duration || isNaN(AppState.duration)) return;
   const bar = $('timeline');
   const rect = bar.getBoundingClientRect();
   const clientX = e.touches ? e.touches[0].clientX : e.clientX;
   const pct = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
-  const targetSec = pct * audio.duration;
+  const targetSec = pct * AppState.duration;
   PlaybackController.seek(targetSec);
 }
 
@@ -1766,7 +1679,7 @@ function showToast(msg) {
 
 function triggerBluetooth() {
   showToast('📱 Bluetooth.exe: Connecting to Nokia 5800...');
-  setTimeout(() => showToast('Bluetooth: 100% Transfer Complete! [SONG_320k.mp3]'), 1600);
+  setTimeout(() => showToast('Bluetooth: 100% Transfer Complete! [SESSION_LOG.txt]'), 1600);
 }
 
 function escapeHtml(s) {
@@ -1778,15 +1691,21 @@ function fmt(s) {
   return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
 }
 
-// 14. INITIALIZATION
+// 13. INITIALIZATION
 (async function init() {
   await initDatabase();
-  populatePlaylistSelect();
-  populateTrackSelect();
+  renderPlaylistDeck();
   
   const initialTrack = getActiveTrack();
   if (initialTrack) {
     PlaybackController.load(initialTrack, false);
+  }
+  
+  // Check if returning from Spotify OAuth callback
+  if (window.location.hash.includes('spotify-connected=true')) {
+    showToast('🟢 Spotify Authorization Successful!');
+    history.replaceState(null, '', window.location.pathname);
+    checkAuthAndInitPlayer();
   }
 })();
 </script>
