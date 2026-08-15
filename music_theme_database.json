@@ -1,0 +1,2656 @@
+{
+  "version": "1.1",
+  "description": "Music-reactive visual theme database for the Indian 2008–2018 nostalgia time capsule",
+  "source": "spotify_tracks_resolved.csv",
+  "families": {
+    "archival-romance": {
+      "visualFamily": "archival-romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "oversized Devanagari editorial",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person."
+    },
+    "domestic-night": {
+      "visualFamily": "domestic-night",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping."
+    },
+    "desi-pop": {
+      "visualFamily": "desi-pop-collage",
+      "atmosphere": "rooftop-after-school",
+      "texture": "halftone-paper",
+      "typography": "loud vernacular poster",
+      "motion": "cutout-bob",
+      "palette": [
+        "#D8482B",
+        "#F2B83F",
+        "#287B72",
+        "#F6E8CC"
+      ],
+      "objects": [
+        "plastic sunglasses",
+        "CD",
+        "phone",
+        "backpack"
+      ],
+      "memory": "A loud, colorful memory: friends, jokes, cheap speakers, and a song playing too many times."
+    },
+    "street-party": {
+      "visualFamily": "street-party",
+      "atmosphere": "wedding-DJ-street",
+      "texture": "screenprint-grain",
+      "typography": "compressed block poster",
+      "motion": "bass-pulse",
+      "palette": [
+        "#A21F2B",
+        "#F08A24",
+        "#F2D05B",
+        "#211A18"
+      ],
+      "objects": [
+        "speaker",
+        "fairy lights",
+        "bike key",
+        "old MP3 player"
+      ],
+      "memory": "The song belongs to a crowded room, a wedding, a road, or a night that refused to be quiet."
+    },
+    "cyber-cafe": {
+      "visualFamily": "cyber-cafe",
+      "atmosphere": "gaming-cafe",
+      "texture": "CRT-scanline",
+      "typography": "pixel-meets-vernacular",
+      "motion": "CRT-flicker",
+      "palette": [
+        "#173C45",
+        "#5A7F7D",
+        "#D2C49B",
+        "#16201E"
+      ],
+      "objects": [
+        "CRT monitor",
+        "optical mouse",
+        "USB drive",
+        "billing slip"
+      ],
+      "memory": "This one feels like shared computers, bad speakers, LAN rooms, and waiting for the download bar."
+    },
+    "indie-drift": {
+      "visualFamily": "indie-drift",
+      "atmosphere": "terrace-in-blue-hour",
+      "texture": "cheap-digital-camera",
+      "typography": "minimal lowercase + scribble",
+      "motion": "grain-float",
+      "palette": [
+        "#243244",
+        "#65748A",
+        "#B8A58A",
+        "#E3D8C8"
+      ],
+      "objects": [
+        "terrace wall",
+        "earphones",
+        "phone",
+        "handwritten lyric"
+      ],
+      "memory": "A private discovery: one song, one pair of earphones, and the feeling that nobody else knew it yet."
+    },
+    "travel-rooftop": {
+      "visualFamily": "travel-rooftop",
+      "atmosphere": "bus-train-window",
+      "texture": "ticket-paper",
+      "typography": "cinematic condensed",
+      "motion": "parallax-scroll",
+      "palette": [
+        "#C96D36",
+        "#D8B66A",
+        "#31566A",
+        "#EFE3C8"
+      ],
+      "objects": [
+        "rail ticket",
+        "backpack",
+        "window reflection",
+        "memory card"
+      ],
+      "memory": "A song that became inseparable from travelling, looking out of a window, or going somewhere."
+    },
+    "retro-bollywood": {
+      "visualFamily": "retro-bollywood",
+      "atmosphere": "old-cinema-room",
+      "texture": "film-dust",
+      "typography": "vintage Hindi title-card",
+      "motion": "projector-flicker",
+      "palette": [
+        "#8B3E2F",
+        "#D2A65A",
+        "#F3DFC0",
+        "#2D2622"
+      ],
+      "objects": [
+        "film ticket",
+        "printed portrait",
+        "radio",
+        "old calendar"
+      ],
+      "memory": "Older than the internet era, but carried into it through television, CDs, parents, cousins, and school friends."
+    }
+  },
+  "tracks": [
+    {
+      "id": 1,
+      "title": "Uska Hi Banana (From \"1920 Evil Returns\")",
+      "artist": "Arijit Singh",
+      "spotify": "https://open.spotify.com/track/3h6Xvd0lISog6GxTk4X6MK",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "oversized Devanagari editorial",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/eaf80f43167c1bb48dc70b406cddbf0e3c6e5507"
+    },
+    {
+      "id": 2,
+      "title": "Tu Zaroori (From \"Zid\")",
+      "artist": "Shaarib Toshi, Sunidhi Chauhan, Sharib Sabri",
+      "spotify": "https://open.spotify.com/track/0JJjxzyDzlSh4hbZvtvqVl",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "romantic Devanagari headline + tiny chat fragments",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/9b0a889f256caec59789e01a02f82150a814a0eb"
+    },
+    {
+      "id": 3,
+      "title": "Oh Sahib - Original Sountrack Of Abdullahpur Ka Devdas",
+      "artist": "Zain Zohaib, Adnan Dhool",
+      "spotify": "https://open.spotify.com/track/6I8ImLg9xfoVRNmcV83mL6",
+      "visualFamily": "indie-drift",
+      "eraMood": "2014–2018",
+      "atmosphere": "terrace-in-blue-hour",
+      "texture": "cheap-digital-camera",
+      "typography": "minimal lowercase + scribble",
+      "motion": "grain-float",
+      "palette": [
+        "#243244",
+        "#65748A",
+        "#B8A58A",
+        "#E3D8C8"
+      ],
+      "objects": [
+        "terrace wall",
+        "earphones",
+        "phone",
+        "handwritten lyric"
+      ],
+      "memory": "A private discovery: one song, one pair of earphones, and the feeling that nobody else knew it yet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/2431035a702457fd56e19a898b70d45b6dbdcd30"
+    },
+    {
+      "id": 4,
+      "title": "Jee Le Zaraa (From \"Talaash\")",
+      "artist": "Vishal Dadlani",
+      "spotify": "https://open.spotify.com/track/5ghQn1RXo76Dz6SD846yc6",
+      "visualFamily": "travel-rooftop",
+      "eraMood": "2008–2018",
+      "atmosphere": "bus-train-window",
+      "texture": "ticket-paper",
+      "typography": "cinematic condensed",
+      "motion": "parallax-scroll",
+      "palette": [
+        "#C96D36",
+        "#D8B66A",
+        "#31566A",
+        "#EFE3C8"
+      ],
+      "objects": [
+        "rail ticket",
+        "backpack",
+        "window reflection",
+        "memory card"
+      ],
+      "memory": "A song that became inseparable from travelling, looking out of a window, or going somewhere.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/b783496264d49ea0ad789ee77051492d4beca4bd"
+    },
+    {
+      "id": 5,
+      "title": "Counting Stars",
+      "artist": "OneRepublic",
+      "spotify": "https://open.spotify.com/track/2tpWsVSb9UEmDRxAl1zhX1",
+      "visualFamily": "travel-rooftop",
+      "eraMood": "2008–2018",
+      "atmosphere": "bus-train-window",
+      "texture": "ticket-paper",
+      "typography": "cinematic condensed",
+      "motion": "parallax-scroll",
+      "palette": [
+        "#C96D36",
+        "#D8B66A",
+        "#31566A",
+        "#EFE3C8"
+      ],
+      "objects": [
+        "rail ticket",
+        "backpack",
+        "window reflection",
+        "memory card"
+      ],
+      "memory": "A song that became inseparable from travelling, looking out of a window, or going somewhere.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/6316f6cf12631da62c5b786421b25e66c3ab4ea6"
+    },
+    {
+      "id": 6,
+      "title": "Smack That",
+      "artist": "Akon, Eminem",
+      "spotify": "https://open.spotify.com/track/2kQuhkFX7uSVepCD3h29g5",
+      "visualFamily": "street-party",
+      "eraMood": "2012–2018",
+      "atmosphere": "wedding-DJ-street",
+      "texture": "screenprint-grain",
+      "typography": "compressed block poster",
+      "motion": "bass-pulse",
+      "palette": [
+        "#A21F2B",
+        "#F08A24",
+        "#F2D05B",
+        "#211A18"
+      ],
+      "objects": [
+        "speaker",
+        "fairy lights",
+        "bike key",
+        "old MP3 player"
+      ],
+      "memory": "The song belongs to a crowded room, a wedding, a road, or a night that refused to be quiet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/9cab8a030feb773e41610953fbc66add579c44ec"
+    },
+    {
+      "id": 7,
+      "title": "Gangsta's Paradise",
+      "artist": "Coolio, L.V.",
+      "spotify": "https://open.spotify.com/track/1DIXPcTDzTj8ZMHt3PDt8p",
+      "visualFamily": "cyber-cafe",
+      "eraMood": "2008–2012",
+      "atmosphere": "gaming-cafe",
+      "texture": "CRT-scanline",
+      "typography": "pixel-meets-vernacular",
+      "motion": "CRT-flicker",
+      "palette": [
+        "#173C45",
+        "#5A7F7D",
+        "#D2C49B",
+        "#16201E"
+      ],
+      "objects": [
+        "CRT monitor",
+        "optical mouse",
+        "USB drive",
+        "billing slip"
+      ],
+      "memory": "This one feels like shared computers, bad speakers, LAN rooms, and waiting for the download bar.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/2ea1ebd68120ba5c09cc491424d233f75b395937"
+    },
+    {
+      "id": 8,
+      "title": "Let Down",
+      "artist": "Radiohead",
+      "spotify": "https://open.spotify.com/track/2fuYa3Lx06QQJAm0MjztKr",
+      "visualFamily": "indie-drift",
+      "eraMood": "2014–2018",
+      "atmosphere": "terrace-in-blue-hour",
+      "texture": "cheap-digital-camera",
+      "typography": "minimal lowercase + scribble",
+      "motion": "grain-float",
+      "palette": [
+        "#243244",
+        "#65748A",
+        "#B8A58A",
+        "#E3D8C8"
+      ],
+      "objects": [
+        "terrace wall",
+        "earphones",
+        "phone",
+        "handwritten lyric"
+      ],
+      "memory": "A private discovery: one song, one pair of earphones, and the feeling that nobody else knew it yet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/d47a5b024207667a80dc36b5852bf851d2f35773"
+    },
+    {
+      "id": 9,
+      "title": "Ranjha",
+      "artist": "Noor Chahal",
+      "spotify": "https://open.spotify.com/track/7xbKboQNFZR3A4unBPmYaJ",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "oversized Devanagari editorial",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/02bd7b1e8b3fd192afa2df194f2d023b9b3bb259"
+    },
+    {
+      "id": 10,
+      "title": "Tu Hai Ki Nahi",
+      "artist": "Ankit Tiwari, Abhendra Kumar Upadhyay",
+      "spotify": "https://open.spotify.com/track/4brSaQIT3bnnE41D042fgL",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/fa81f74c5b9854b57259a4794dec3222cc56b0ec"
+    },
+    {
+      "id": 11,
+      "title": "Zaroorat",
+      "artist": "Mustafa Zahid, Mithoon",
+      "spotify": "https://open.spotify.com/track/32U1XMh3DKlm45uvpofhvY",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/56d17d7d23a56e42eb18c3c026c7664911b79185"
+    },
+    {
+      "id": 12,
+      "title": "Galat Baat Hai (From \"Main Tera Hero\")",
+      "artist": "Neeti Mohan, Javed Ali",
+      "spotify": "https://open.spotify.com/track/1kgiD6neS8DGt0FbiMoEkG",
+      "visualFamily": "desi-pop-collage",
+      "eraMood": "2012–2016",
+      "atmosphere": "rooftop-after-school",
+      "texture": "halftone-paper",
+      "typography": "loud vernacular poster",
+      "motion": "beat-synced cutout collage",
+      "palette": [
+        "#D8482B",
+        "#F2B83F",
+        "#287B72",
+        "#F6E8CC"
+      ],
+      "objects": [
+        "plastic sunglasses",
+        "CD",
+        "phone",
+        "backpack"
+      ],
+      "memory": "A loud, colorful memory: friends, jokes, cheap speakers, and a song playing too many times.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/438d798e33f7bd4781cff5ab3871f57d56a93d28"
+    },
+    {
+      "id": 13,
+      "title": "Oh Girl You're Mine .",
+      "artist": "Tarun Sagar, Alyssa Mendonsa, Loy Mendonsa",
+      "spotify": "https://open.spotify.com/track/4O5ERhWIhAnBelhNDHcSlA",
+      "visualFamily": "desi-pop-collage",
+      "eraMood": "2012–2016",
+      "atmosphere": "rooftop-after-school",
+      "texture": "halftone-paper",
+      "typography": "loud vernacular poster",
+      "motion": "cutout-bob",
+      "palette": [
+        "#D8482B",
+        "#F2B83F",
+        "#287B72",
+        "#F6E8CC"
+      ],
+      "objects": [
+        "plastic sunglasses",
+        "CD",
+        "phone",
+        "backpack"
+      ],
+      "memory": "A loud, colorful memory: friends, jokes, cheap speakers, and a song playing too many times.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/804e5f24855270f90c3d190678e7305e1930fabf"
+    },
+    {
+      "id": 14,
+      "title": "Aadat Se Majboor",
+      "artist": "Salim–Sulaiman, Benny Dayal, Ranveer Singh, Amitabh Bhattacharya",
+      "spotify": "https://open.spotify.com/track/7CDP4uXu6mkBDzaTOx9yTS",
+      "visualFamily": "desi-pop-collage",
+      "eraMood": "2012–2016",
+      "atmosphere": "rooftop-after-school",
+      "texture": "halftone-paper",
+      "typography": "loud vernacular poster",
+      "motion": "beat-synced cutout collage",
+      "palette": [
+        "#D8482B",
+        "#F2B83F",
+        "#287B72",
+        "#F6E8CC"
+      ],
+      "objects": [
+        "plastic sunglasses",
+        "CD",
+        "phone",
+        "backpack"
+      ],
+      "memory": "A loud, colorful memory: friends, jokes, cheap speakers, and a song playing too many times.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/ff6238c0c3b59e065d59aa1e93b05cbfce2917e3"
+    },
+    {
+      "id": 15,
+      "title": "Aa Toh Sahi",
+      "artist": "Meet Bros., Neha Kakkar, Roach Killa",
+      "spotify": "https://open.spotify.com/track/1f3GOFy8WQ3ab4GP7c26QR",
+      "visualFamily": "street-party",
+      "eraMood": "2012–2018",
+      "atmosphere": "wedding-DJ-street",
+      "texture": "screenprint-grain",
+      "typography": "compressed block poster",
+      "motion": "bass-pulse",
+      "palette": [
+        "#A21F2B",
+        "#F08A24",
+        "#F2D05B",
+        "#211A18"
+      ],
+      "objects": [
+        "speaker",
+        "fairy lights",
+        "bike key",
+        "old MP3 player"
+      ],
+      "memory": "The song belongs to a crowded room, a wedding, a road, or a night that refused to be quiet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/850ed06e4a322141cd68f39fcfd03ad06e7f97d8"
+    },
+    {
+      "id": 16,
+      "title": "Desi Kalakaar",
+      "artist": "Yo Yo Honey Singh",
+      "spotify": "https://open.spotify.com/track/7m4CgL81VVIHaaiSxyH922",
+      "visualFamily": "street-party",
+      "eraMood": "2012–2018",
+      "atmosphere": "wedding-DJ-street",
+      "texture": "screenprint-grain",
+      "typography": "compressed block poster",
+      "motion": "beat-synced cutout collage",
+      "palette": [
+        "#A21F2B",
+        "#F08A24",
+        "#F2D05B",
+        "#211A18"
+      ],
+      "objects": [
+        "speaker",
+        "fairy lights",
+        "bike key",
+        "old MP3 player"
+      ],
+      "memory": "The song belongs to a crowded room, a wedding, a road, or a night that refused to be quiet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/8d55abe443f7738f42727ef20d90c245952d4f2e"
+    },
+    {
+      "id": 17,
+      "title": "Humraah (From \"Malang - Unleash The Madness\")",
+      "artist": "Sachet Tandon, Kunaal Vermaa, The Fusion Project",
+      "spotify": "https://open.spotify.com/track/4xmkpE1Si5JL7NFxWrhV0S",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/870768f76722be44f7d1154ec7d067aaf351d054"
+    },
+    {
+      "id": 18,
+      "title": "Jeena Jeena",
+      "artist": "Sachin-Jigar, Atif Aslam",
+      "spotify": "https://open.spotify.com/track/5lKE040hUfDAKOR8HLG92p",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "oversized Devanagari editorial",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/83ff15debc89b5f652f0e2fd01fb2830957a055c"
+    },
+    {
+      "id": 19,
+      "title": "Khuda Bhi",
+      "artist": "Tony Kakkar, Mohit Chauhan, Manoj Muntashir",
+      "spotify": "https://open.spotify.com/track/0ZDIbqhCCa0i3j5WDZioEP",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/de1e26d9d3a89330e15d2a7bed0500b8911d26a8"
+    },
+    {
+      "id": 20,
+      "title": "Tera Zikr",
+      "artist": "Darshan Raval",
+      "spotify": "https://open.spotify.com/track/0OfaueVeRebAfWsAHajj3z",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/86c4d1ba84b89c0f25262d1f3d9cd00596887e25"
+    },
+    {
+      "id": 21,
+      "title": "Ek Raat",
+      "artist": "Vilen",
+      "spotify": "https://open.spotify.com/track/5trLYW0GIV2xESg4lbJrhY",
+      "visualFamily": "indie-drift",
+      "eraMood": "2014–2018",
+      "atmosphere": "terrace-in-blue-hour",
+      "texture": "cheap-digital-camera",
+      "typography": "minimal lowercase + scribble",
+      "motion": "grain-float",
+      "palette": [
+        "#243244",
+        "#65748A",
+        "#B8A58A",
+        "#E3D8C8"
+      ],
+      "objects": [
+        "terrace wall",
+        "earphones",
+        "phone",
+        "handwritten lyric",
+        "glowing notification dot"
+      ],
+      "memory": "A private discovery: one song, one pair of earphones, and the feeling that nobody else knew it yet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/4a2f4d040368ef813b7eba882639d2906fbbaaae"
+    },
+    {
+      "id": 22,
+      "title": "Saanson Ko (From \"Zid\")",
+      "artist": "Shaarib Toshi, Arijit Singh",
+      "spotify": "https://open.spotify.com/track/1HzNbxPRn9onoxxeZByHYJ",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/19c5f97ee30469633876147e17c768d6e3fc4b28"
+    },
+    {
+      "id": 23,
+      "title": "Allah Waariyan",
+      "artist": "Shafqat Amanat Ali, Arko Pravo Mukherjee",
+      "spotify": "https://open.spotify.com/track/6YYVzVapUF3UnZQ0igasl3",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/a940bfd052b772ce12a0ef15c2ef8036b7b39586"
+    },
+    {
+      "id": 24,
+      "title": "Switty Tera Pyaar Chaida",
+      "artist": "Ram Sampath, Keerthi Sagathia",
+      "spotify": "https://open.spotify.com/track/0jWrfBcKMBQjJnDbpM6GMu",
+      "visualFamily": "desi-pop-collage",
+      "eraMood": "2012–2016",
+      "atmosphere": "rooftop-after-school",
+      "texture": "halftone-paper",
+      "typography": "romantic Devanagari headline + tiny chat fragments",
+      "motion": "beat-synced cutout collage",
+      "palette": [
+        "#D8482B",
+        "#F2B83F",
+        "#287B72",
+        "#F6E8CC"
+      ],
+      "objects": [
+        "plastic sunglasses",
+        "CD",
+        "phone",
+        "backpack"
+      ],
+      "memory": "A loud, colorful memory: friends, jokes, cheap speakers, and a song playing too many times.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/0a0718d925871eb914fda694828aa6d16a7ff7ed"
+    },
+    {
+      "id": 25,
+      "title": "Just Love Me: Main Akela",
+      "artist": "Sonu Nigam",
+      "spotify": "https://open.spotify.com/track/0uhreuWOD9UunFBytsrUsQ",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/26bdfc4b0083edda00d3f9a91d9edd9ef6f9a7ce"
+    },
+    {
+      "id": 26,
+      "title": "Ganpat",
+      "artist": "Mika Singh, Anchal",
+      "spotify": "https://open.spotify.com/track/5RH4M64x1jvPMWHN5S2LAz",
+      "visualFamily": "street-party",
+      "eraMood": "2012–2018",
+      "atmosphere": "wedding-DJ-street",
+      "texture": "screenprint-grain",
+      "typography": "compressed block poster",
+      "motion": "beat-synced cutout collage",
+      "palette": [
+        "#A21F2B",
+        "#F08A24",
+        "#F2D05B",
+        "#211A18"
+      ],
+      "objects": [
+        "speaker",
+        "fairy lights",
+        "bike key",
+        "old MP3 player"
+      ],
+      "memory": "The song belongs to a crowded room, a wedding, a road, or a night that refused to be quiet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/41af1c341159de2b4a838895bb28bcc31cbad2b8"
+    },
+    {
+      "id": 27,
+      "title": "Banjaara",
+      "artist": "Sohail Sen, Sukhwinder Singh, Neelesh Misra",
+      "spotify": "https://open.spotify.com/track/0XjHjMiFErp8ZTOIpA6eRS",
+      "visualFamily": "travel-rooftop",
+      "eraMood": "2008–2018",
+      "atmosphere": "bus-train-window",
+      "texture": "ticket-paper",
+      "typography": "cinematic condensed",
+      "motion": "parallax-scroll",
+      "palette": [
+        "#C96D36",
+        "#D8B66A",
+        "#31566A",
+        "#EFE3C8"
+      ],
+      "objects": [
+        "rail ticket",
+        "backpack",
+        "window reflection",
+        "memory card"
+      ],
+      "memory": "A song that became inseparable from travelling, looking out of a window, or going somewhere.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/40b8ae97a7d1175259c227778ee2a016bef5abc0"
+    },
+    {
+      "id": 28,
+      "title": "Tujhe Main Pyar Karu (From \"1920\")",
+      "artist": "Kailash Kher",
+      "spotify": "https://open.spotify.com/track/58ieSeFMVmDtSeybyoRity",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "romantic Devanagari headline + tiny chat fragments",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/e0084bee71ed188c5dabe686f9f8869155fdcc0f"
+    },
+    {
+      "id": 29,
+      "title": "Chaahat",
+      "artist": "Jeet Gannguli, Rahat Fateh Ali Khan, Sayeed Quadri",
+      "spotify": "https://open.spotify.com/track/6cLdrOr82mTQdwaqT9fkou",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "romantic Devanagari headline + tiny chat fragments",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/e61ab5399e2628d2223cd1829982146b90f062d0"
+    },
+    {
+      "id": 30,
+      "title": "Rehnuma",
+      "artist": "Shreya Ghoshal, Inder Bawra",
+      "spotify": "https://open.spotify.com/track/3zb5Omz3mP7XRl7fDfiquc",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "oversized Devanagari editorial",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/8ef040a1b195155853bcec2fc9b52e3dc6ad0fde"
+    },
+    {
+      "id": 31,
+      "title": "Katra Katra",
+      "artist": "Ankit Tiwari, Prakriti Kakar",
+      "spotify": "https://open.spotify.com/track/0FMend2Dt9IUVDDtAPnLxO",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/3cda9d8709aa1cab7bb3567865db0ac942c685df"
+    },
+    {
+      "id": 32,
+      "title": "Awari",
+      "artist": "Adnan Dhool, Momina Mustehsan, Rabi Ahmed",
+      "spotify": "https://open.spotify.com/track/7IEww1rwWe1scos6rarOYh",
+      "visualFamily": "indie-drift",
+      "eraMood": "2014–2018",
+      "atmosphere": "terrace-in-blue-hour",
+      "texture": "cheap-digital-camera",
+      "typography": "minimal lowercase + scribble",
+      "motion": "grain-float",
+      "palette": [
+        "#243244",
+        "#65748A",
+        "#B8A58A",
+        "#E3D8C8"
+      ],
+      "objects": [
+        "terrace wall",
+        "earphones",
+        "phone",
+        "handwritten lyric"
+      ],
+      "memory": "A private discovery: one song, one pair of earphones, and the feeling that nobody else knew it yet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/1b1a95e4353fa72e9f128013096e26b2d291c0ef"
+    },
+    {
+      "id": 33,
+      "title": "Aa Zara",
+      "artist": "Sunidhi Chauhan, Sangeet & Siddharth, Kumaar",
+      "spotify": "https://open.spotify.com/track/42epVqODeb3JYwG8XwahPi",
+      "visualFamily": "desi-pop-collage",
+      "eraMood": "2012–2016",
+      "atmosphere": "rooftop-after-school",
+      "texture": "halftone-paper",
+      "typography": "loud vernacular poster",
+      "motion": "cutout-bob",
+      "palette": [
+        "#D8482B",
+        "#F2B83F",
+        "#287B72",
+        "#F6E8CC"
+      ],
+      "objects": [
+        "plastic sunglasses",
+        "CD",
+        "phone",
+        "backpack"
+      ],
+      "memory": "A loud, colorful memory: friends, jokes, cheap speakers, and a song playing too many times.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/669309ac36cbd562faae7cf936af589c1c39f40a"
+    },
+    {
+      "id": 34,
+      "title": "Bol Do Na Zara",
+      "artist": "Armaan Malik",
+      "spotify": "https://open.spotify.com/track/5XD2tP1DRH2NJgp45HiEQA",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "romantic Devanagari headline + tiny chat fragments",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/f3b3fb56478359fba03121efea9bca1edfbb2f94"
+    },
+    {
+      "id": 35,
+      "title": "Yeh Junoon",
+      "artist": "Mustafa Zahid",
+      "spotify": "https://open.spotify.com/track/7D7KjOOyVsPaxo7evQp6ML",
+      "visualFamily": "indie-drift",
+      "eraMood": "2014–2018",
+      "atmosphere": "terrace-in-blue-hour",
+      "texture": "cheap-digital-camera",
+      "typography": "minimal lowercase + scribble",
+      "motion": "grain-float",
+      "palette": [
+        "#243244",
+        "#65748A",
+        "#B8A58A",
+        "#E3D8C8"
+      ],
+      "objects": [
+        "terrace wall",
+        "earphones",
+        "phone",
+        "handwritten lyric"
+      ],
+      "memory": "A private discovery: one song, one pair of earphones, and the feeling that nobody else knew it yet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/d15c2e557d02e0c7e79bc1e3b3327a424b656979"
+    },
+    {
+      "id": 36,
+      "title": "Ek Din Teri Raahon",
+      "artist": "Javed Ali, Pritam",
+      "spotify": "https://open.spotify.com/track/6UEhNvccAc4OyEDJYB5brb",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "oversized Devanagari editorial",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/5060f4c0649920d1e1b08bcb18270280124e63c9"
+    },
+    {
+      "id": 37,
+      "title": "Dil De Diya Hai",
+      "artist": "Anand Raj Anand",
+      "spotify": "https://open.spotify.com/track/2zT6KfK583MkcLIHLBO8De",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/f871682f9e6f505b7d2756ffa8748049b4ae610b"
+    },
+    {
+      "id": 38,
+      "title": "Zehnaseeb",
+      "artist": "Vishal-Shekhar, Chinmayi, Shekhar Ravjiani",
+      "spotify": "https://open.spotify.com/track/3xF15SqY32Mno3UUMBirhU",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "oversized Devanagari editorial",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/13d8bbfba6c1c2540a6e74e8c86a9164cfaa166a"
+    },
+    {
+      "id": 39,
+      "title": "Ek Ladki Bheegi Bhagi Si",
+      "artist": "Kishore Kumar, S. D. Burman",
+      "spotify": "https://open.spotify.com/track/2wM51RIXhiuFbILoaPp72w",
+      "visualFamily": "retro-bollywood",
+      "eraMood": "late-2000s roots",
+      "atmosphere": "old-cinema-room",
+      "texture": "film-dust",
+      "typography": "vintage Hindi title-card",
+      "motion": "projector-flicker",
+      "palette": [
+        "#8B3E2F",
+        "#D2A65A",
+        "#F3DFC0",
+        "#2D2622"
+      ],
+      "objects": [
+        "film ticket",
+        "printed portrait",
+        "radio",
+        "old calendar"
+      ],
+      "memory": "Older than the internet era, but carried into it through television, CDs, parents, cousins, and school friends.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/24b2cdf075fcfe73d1499b9f0e4122fa8696baba"
+    },
+    {
+      "id": 40,
+      "title": "Blue Eyes",
+      "artist": "Yo Yo Honey Singh",
+      "spotify": "https://open.spotify.com/track/7wW9scVNLYFLsmBb1yAUmS",
+      "visualFamily": "street-party",
+      "eraMood": "2012–2018",
+      "atmosphere": "wedding-DJ-street",
+      "texture": "screenprint-grain",
+      "typography": "compressed block poster",
+      "motion": "beat-synced cutout collage",
+      "palette": [
+        "#A21F2B",
+        "#F08A24",
+        "#F2D05B",
+        "#211A18"
+      ],
+      "objects": [
+        "speaker",
+        "fairy lights",
+        "bike key",
+        "old MP3 player"
+      ],
+      "memory": "The song belongs to a crowded room, a wedding, a road, or a night that refused to be quiet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/656611d17a4ac9ffe174a3ae2a5883e746e3c57b"
+    },
+    {
+      "id": 41,
+      "title": "Kaun Nachdi (From \"Sonu Ke Titu Ki Sweety\")",
+      "artist": "Guru Randhawa, Neeti Mohan",
+      "spotify": "https://open.spotify.com/track/3s7m0jmCXGcM8tmlvjCvAa",
+      "visualFamily": "street-party",
+      "eraMood": "2012–2018",
+      "atmosphere": "wedding-DJ-street",
+      "texture": "screenprint-grain",
+      "typography": "compressed block poster",
+      "motion": "beat-synced cutout collage",
+      "palette": [
+        "#A21F2B",
+        "#F08A24",
+        "#F2D05B",
+        "#211A18"
+      ],
+      "objects": [
+        "speaker",
+        "fairy lights",
+        "bike key",
+        "old MP3 player"
+      ],
+      "memory": "The song belongs to a crowded room, a wedding, a road, or a night that refused to be quiet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/c16df3e87f8423ccc513c88732bb2354e2c0bbc1"
+    },
+    {
+      "id": 42,
+      "title": "Baby Doll",
+      "artist": "Meet Bros Anjjan, Kanika Kapoor",
+      "spotify": "https://open.spotify.com/track/5c3mUtkS8FvumKaVkcpB0H",
+      "visualFamily": "street-party",
+      "eraMood": "2012–2018",
+      "atmosphere": "wedding-DJ-street",
+      "texture": "screenprint-grain",
+      "typography": "compressed block poster",
+      "motion": "beat-synced cutout collage",
+      "palette": [
+        "#A21F2B",
+        "#F08A24",
+        "#F2D05B",
+        "#211A18"
+      ],
+      "objects": [
+        "speaker",
+        "fairy lights",
+        "bike key",
+        "old MP3 player"
+      ],
+      "memory": "The song belongs to a crowded room, a wedding, a road, or a night that refused to be quiet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/a8531fa90441f5478d0b6d822ffaef01f36fa011"
+    },
+    {
+      "id": 43,
+      "title": "Baaki Baatein Peene Baad (Shots) (feat. Badshah)",
+      "artist": "Arjun Kanungo, Mayur Puri, Badshah",
+      "spotify": "https://open.spotify.com/track/2RBkVQwpkDeYytMTQwjyTk",
+      "visualFamily": "street-party",
+      "eraMood": "2012–2018",
+      "atmosphere": "wedding-DJ-street",
+      "texture": "screenprint-grain",
+      "typography": "compressed block poster",
+      "motion": "bass-pulse",
+      "palette": [
+        "#A21F2B",
+        "#F08A24",
+        "#F2D05B",
+        "#211A18"
+      ],
+      "objects": [
+        "speaker",
+        "fairy lights",
+        "bike key",
+        "old MP3 player"
+      ],
+      "memory": "The song belongs to a crowded room, a wedding, a road, or a night that refused to be quiet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/c3b7165a7e51ac9583d42b09c6b369e8ce62026d"
+    },
+    {
+      "id": 44,
+      "title": "Bekhayali (From \"Kabir Singh\")",
+      "artist": "Sachet Tandon, Sachet-Parampara",
+      "spotify": "https://open.spotify.com/track/1feANd8EfcDP5UqSvbheM3",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/bd81daa82f9ef99a27aa6be34325623f8ec8ccb4"
+    },
+    {
+      "id": 45,
+      "title": "Kaise Hua (From \"Kabir Singh\")",
+      "artist": "Vishal Mishra, Manoj Muntashir",
+      "spotify": "https://open.spotify.com/track/1y1rQTkWmrZdJmjwuK07GC",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/b97ddc4e8cff2f02d4242a3b16830defe0b0a532"
+    },
+    {
+      "id": 46,
+      "title": "Mann Mera",
+      "artist": "Gajendra Verma",
+      "spotify": "https://open.spotify.com/track/0mwAlZqPUWpZJIut93y40W",
+      "visualFamily": "indie-drift",
+      "eraMood": "2014–2018",
+      "atmosphere": "terrace-in-blue-hour",
+      "texture": "cheap-digital-camera",
+      "typography": "minimal lowercase + scribble",
+      "motion": "grain-float",
+      "palette": [
+        "#243244",
+        "#65748A",
+        "#B8A58A",
+        "#E3D8C8"
+      ],
+      "objects": [
+        "terrace wall",
+        "earphones",
+        "phone",
+        "handwritten lyric"
+      ],
+      "memory": "A private discovery: one song, one pair of earphones, and the feeling that nobody else knew it yet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/f54ab9b3634a1f9ade3551c2c2c5e027bbf1a560"
+    },
+    {
+      "id": 47,
+      "title": "Kaho Na Kaho",
+      "artist": "Anu Malik, Amir Jamal",
+      "spotify": "https://open.spotify.com/track/3zH1P7gc5petyL0sYCF67K",
+      "visualFamily": "retro-bollywood",
+      "eraMood": "late-2000s roots",
+      "atmosphere": "old-cinema-room",
+      "texture": "film-dust",
+      "typography": "vintage Hindi title-card",
+      "motion": "projector-flicker",
+      "palette": [
+        "#8B3E2F",
+        "#D2A65A",
+        "#F3DFC0",
+        "#2D2622"
+      ],
+      "objects": [
+        "film ticket",
+        "printed portrait",
+        "radio",
+        "old calendar"
+      ],
+      "memory": "Older than the internet era, but carried into it through television, CDs, parents, cousins, and school friends.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/90fef1927d1631197f683239009fd70c2c87330a"
+    },
+    {
+      "id": 48,
+      "title": "Dil Kyun Yeh Mera (From \"Kites\")",
+      "artist": "KK",
+      "spotify": "https://open.spotify.com/track/6kksNR12b8NWKQVIBdeYRe",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "oversized Devanagari editorial",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/c33cbe60a7f74142140f54c61ffc859f3cf90137"
+    },
+    {
+      "id": 49,
+      "title": "Saiyyan",
+      "artist": "Kailash Kher, Paresh Kamath, Naresh Kamath",
+      "spotify": "https://open.spotify.com/track/37AGZMVr5V8mEMcCmGHroZ",
+      "visualFamily": "indie-drift",
+      "eraMood": "2014–2018",
+      "atmosphere": "terrace-in-blue-hour",
+      "texture": "cheap-digital-camera",
+      "typography": "minimal lowercase + scribble",
+      "motion": "grain-float",
+      "palette": [
+        "#243244",
+        "#65748A",
+        "#B8A58A",
+        "#E3D8C8"
+      ],
+      "objects": [
+        "terrace wall",
+        "earphones",
+        "phone",
+        "handwritten lyric"
+      ],
+      "memory": "A private discovery: one song, one pair of earphones, and the feeling that nobody else knew it yet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/16b9b49de84b46219519dbd197cc1a36b644197c"
+    },
+    {
+      "id": 50,
+      "title": "Galliyan",
+      "artist": "Ankit Tiwari, Manoj Muntashir",
+      "spotify": "https://open.spotify.com/track/3ySVdXje5nm31d7vL3jNV3",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/977c8127cce9121dedd3f6604b8ca0b978909cfa"
+    },
+    {
+      "id": 51,
+      "title": "Family Affair",
+      "artist": "Mary J. Blige",
+      "spotify": "https://open.spotify.com/track/3aw9iWUQ3VrPQltgwvN9Xu",
+      "visualFamily": "street-party",
+      "eraMood": "2012–2018",
+      "atmosphere": "wedding-DJ-street",
+      "texture": "screenprint-grain",
+      "typography": "compressed block poster",
+      "motion": "bass-pulse",
+      "palette": [
+        "#A21F2B",
+        "#F08A24",
+        "#F2D05B",
+        "#211A18"
+      ],
+      "objects": [
+        "speaker",
+        "fairy lights",
+        "bike key",
+        "old MP3 player"
+      ],
+      "memory": "The song belongs to a crowded room, a wedding, a road, or a night that refused to be quiet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/2b7bfcc9c6e074b70ca3bdb219c174d7c8133116"
+    },
+    {
+      "id": 52,
+      "title": "Love Dose",
+      "artist": "Yo Yo Honey Singh",
+      "spotify": "https://open.spotify.com/track/1QZRCi2Z1DQQaR6bGAzhtN",
+      "visualFamily": "street-party",
+      "eraMood": "2012–2018",
+      "atmosphere": "wedding-DJ-street",
+      "texture": "screenprint-grain",
+      "typography": "compressed block poster",
+      "motion": "beat-synced cutout collage",
+      "palette": [
+        "#A21F2B",
+        "#F08A24",
+        "#F2D05B",
+        "#211A18"
+      ],
+      "objects": [
+        "speaker",
+        "fairy lights",
+        "bike key",
+        "old MP3 player"
+      ],
+      "memory": "The song belongs to a crowded room, a wedding, a road, or a night that refused to be quiet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/70818a9df6612bdf8d75176ad74229d599fc880b"
+    },
+    {
+      "id": 53,
+      "title": "Tu Hi Haqeeqat",
+      "artist": "Pritam, Javed Ali, Irshan Ashraf, Shadab, Sayeed Quadri",
+      "spotify": "https://open.spotify.com/track/3OLFqbd9ZeVjaUKTiaLsD6",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/b7e8019ebfba8526458df0775dba60607cfefcdf"
+    },
+    {
+      "id": 54,
+      "title": "Tujhe Bhula Diya",
+      "artist": "Vishal-Shekhar, Mohit Chauhan, Shekhar Ravjiani, Shruti Pathak",
+      "spotify": "https://open.spotify.com/track/4r8JqkhpTb5tzSKKHnVJIJ",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/b563b5a5ae55db67d57004ac63651ebf8334cbcc"
+    },
+    {
+      "id": 55,
+      "title": "Jiya Dhadak Dhadak Jaye",
+      "artist": "Rohail Hyatt, Faisal Rafi, Rahat Fateh Ali Khan",
+      "spotify": "https://open.spotify.com/track/56C574oTBq65dbs4PE284S",
+      "visualFamily": "indie-drift",
+      "eraMood": "2014–2018",
+      "atmosphere": "terrace-in-blue-hour",
+      "texture": "cheap-digital-camera",
+      "typography": "minimal lowercase + scribble",
+      "motion": "grain-float",
+      "palette": [
+        "#243244",
+        "#65748A",
+        "#B8A58A",
+        "#E3D8C8"
+      ],
+      "objects": [
+        "terrace wall",
+        "earphones",
+        "phone",
+        "handwritten lyric"
+      ],
+      "memory": "A private discovery: one song, one pair of earphones, and the feeling that nobody else knew it yet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/eeeb59ffda41df6242c453348c79ee0cf5b21b21"
+    },
+    {
+      "id": 56,
+      "title": "Zara Zara",
+      "artist": "Bombay Jayashri",
+      "spotify": "https://open.spotify.com/track/7wrYBASu0OoxoDErd4Edxd",
+      "visualFamily": "retro-bollywood",
+      "eraMood": "late-2000s roots",
+      "atmosphere": "old-cinema-room",
+      "texture": "film-dust",
+      "typography": "vintage Hindi title-card",
+      "motion": "projector-flicker",
+      "palette": [
+        "#8B3E2F",
+        "#D2A65A",
+        "#F3DFC0",
+        "#2D2622"
+      ],
+      "objects": [
+        "film ticket",
+        "printed portrait",
+        "radio",
+        "old calendar"
+      ],
+      "memory": "Older than the internet era, but carried into it through television, CDs, parents, cousins, and school friends.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/832aea0f3f34cef260e549e0b07b2f74572fa107"
+    },
+    {
+      "id": 57,
+      "title": "Iss Tarah",
+      "artist": "Chaar Diwaari, Sonu Nigam",
+      "spotify": "https://open.spotify.com/track/1hj2XHe0acA4QuAS0HSxsz",
+      "visualFamily": "indie-drift",
+      "eraMood": "2014–2018",
+      "atmosphere": "terrace-in-blue-hour",
+      "texture": "cheap-digital-camera",
+      "typography": "minimal lowercase + scribble",
+      "motion": "grain-float",
+      "palette": [
+        "#243244",
+        "#65748A",
+        "#B8A58A",
+        "#E3D8C8"
+      ],
+      "objects": [
+        "terrace wall",
+        "earphones",
+        "phone",
+        "handwritten lyric"
+      ],
+      "memory": "A private discovery: one song, one pair of earphones, and the feeling that nobody else knew it yet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/dfabe5056cbf727ddc2247db28568e0c4f0e60f5"
+    },
+    {
+      "id": 58,
+      "title": "Aarzu",
+      "artist": "Noor, Khan, Madhurxo",
+      "spotify": "https://open.spotify.com/track/0wHYuCTWPntEgWiUVED4wB",
+      "visualFamily": "indie-drift",
+      "eraMood": "2014–2018",
+      "atmosphere": "terrace-in-blue-hour",
+      "texture": "cheap-digital-camera",
+      "typography": "minimal lowercase + scribble",
+      "motion": "grain-float",
+      "palette": [
+        "#243244",
+        "#65748A",
+        "#B8A58A",
+        "#E3D8C8"
+      ],
+      "objects": [
+        "terrace wall",
+        "earphones",
+        "phone",
+        "handwritten lyric"
+      ],
+      "memory": "A private discovery: one song, one pair of earphones, and the feeling that nobody else knew it yet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/888988ab8ca9568918ab71dfff99a31337de9db9"
+    },
+    {
+      "id": 59,
+      "title": "Feeka",
+      "artist": "gini, NEVERSOBER",
+      "spotify": "https://open.spotify.com/track/0KtpHwKA3UylFJyaJcdBxv",
+      "visualFamily": "indie-drift",
+      "eraMood": "2014–2018",
+      "atmosphere": "terrace-in-blue-hour",
+      "texture": "cheap-digital-camera",
+      "typography": "minimal lowercase + scribble",
+      "motion": "grain-float",
+      "palette": [
+        "#243244",
+        "#65748A",
+        "#B8A58A",
+        "#E3D8C8"
+      ],
+      "objects": [
+        "terrace wall",
+        "earphones",
+        "phone",
+        "handwritten lyric"
+      ],
+      "memory": "A private discovery: one song, one pair of earphones, and the feeling that nobody else knew it yet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/1e95b0bddb7a21fe4ba22ae1035e071dde6c0f84"
+    },
+    {
+      "id": 60,
+      "title": "Deewaana Deewaana",
+      "artist": "A.R. Rahman, Irshad Kamil",
+      "spotify": "https://open.spotify.com/track/47RTQoh3pzjhWLUMllNRRJ",
+      "visualFamily": "travel-rooftop",
+      "eraMood": "2008–2018",
+      "atmosphere": "bus-train-window",
+      "texture": "ticket-paper",
+      "typography": "cinematic condensed",
+      "motion": "parallax-scroll",
+      "palette": [
+        "#C96D36",
+        "#D8B66A",
+        "#31566A",
+        "#EFE3C8"
+      ],
+      "objects": [
+        "rail ticket",
+        "backpack",
+        "window reflection",
+        "memory card"
+      ],
+      "memory": "A song that became inseparable from travelling, looking out of a window, or going somewhere.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/f3b046680c4b6b0da8b8dde7ed27f2ad224b8a32"
+    },
+    {
+      "id": 61,
+      "title": "Millionaire",
+      "artist": "Yo Yo Honey Singh",
+      "spotify": "https://open.spotify.com/track/78BWCd70D1X6LMkDZm1UoF",
+      "visualFamily": "street-party",
+      "eraMood": "2012–2018",
+      "atmosphere": "wedding-DJ-street",
+      "texture": "screenprint-grain",
+      "typography": "compressed block poster",
+      "motion": "beat-synced cutout collage",
+      "palette": [
+        "#A21F2B",
+        "#F08A24",
+        "#F2D05B",
+        "#211A18"
+      ],
+      "objects": [
+        "speaker",
+        "fairy lights",
+        "bike key",
+        "old MP3 player"
+      ],
+      "memory": "The song belongs to a crowded room, a wedding, a road, or a night that refused to be quiet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/6cdc3a44c774d1bc832c03b5269000322340f6e5"
+    },
+    {
+      "id": 62,
+      "title": "Maahi",
+      "artist": "Shaarib Toshi, Toshi Sabri, Sayeed Quadri",
+      "spotify": "https://open.spotify.com/track/4bIQXffbALkCC0Xo6aTicP",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/ec68248dc023ced05cfabd919293ea393b528657"
+    },
+    {
+      "id": 63,
+      "title": "Wavy",
+      "artist": "Karan Aujla, Jay Trak",
+      "spotify": "https://open.spotify.com/track/4d2jV5fmX6hbRwaRbY39dt",
+      "visualFamily": "street-party",
+      "eraMood": "2012–2018",
+      "atmosphere": "wedding-DJ-street",
+      "texture": "screenprint-grain",
+      "typography": "compressed block poster",
+      "motion": "beat-synced cutout collage",
+      "palette": [
+        "#A21F2B",
+        "#F08A24",
+        "#F2D05B",
+        "#211A18"
+      ],
+      "objects": [
+        "speaker",
+        "fairy lights",
+        "bike key",
+        "old MP3 player"
+      ],
+      "memory": "The song belongs to a crowded room, a wedding, a road, or a night that refused to be quiet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/42666d9f724a3c08d19a552e3da59a483825f476"
+    },
+    {
+      "id": 64,
+      "title": "Superman",
+      "artist": "Eminem, Dina Rae",
+      "spotify": "https://open.spotify.com/track/4woTEX1wYOTGDqNXuavlRC",
+      "visualFamily": "cyber-cafe",
+      "eraMood": "2008–2012",
+      "atmosphere": "gaming-cafe",
+      "texture": "CRT-scanline",
+      "typography": "pixel-meets-vernacular",
+      "motion": "CRT-flicker",
+      "palette": [
+        "#173C45",
+        "#5A7F7D",
+        "#D2C49B",
+        "#16201E"
+      ],
+      "objects": [
+        "CRT monitor",
+        "optical mouse",
+        "USB drive",
+        "billing slip"
+      ],
+      "memory": "This one feels like shared computers, bad speakers, LAN rooms, and waiting for the download bar.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/8625034728d0e1a6971ab17f003fecaad74f63b4"
+    },
+    {
+      "id": 65,
+      "title": "Tu Hi Hai Aashiqui - Duet",
+      "artist": "Palash Muchhal, Arijit Singh, Palak Muchhal",
+      "spotify": "https://open.spotify.com/track/59g5a4aZJGIcRJOWuYU06H",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "romantic Devanagari headline + tiny chat fragments",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/fb842517b165c9b6deceaff8bb9fdba42958cff7"
+    },
+    {
+      "id": 66,
+      "title": "Main Woh Chaand",
+      "artist": "Darshan Raval",
+      "spotify": "https://open.spotify.com/track/06uNwpGEx0XElATDWFwsxZ",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "oversized Devanagari editorial",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/10ee6ddbc5221c90b0822d257a5e5f4dad614a95"
+    },
+    {
+      "id": 67,
+      "title": "Ek Dil Ek Jaan (From \"Padmaavat\")",
+      "artist": "Shivam Pathak, A.M. Turaz",
+      "spotify": "https://open.spotify.com/track/0M9UxL5CebtmlijPMH6KfW",
+      "visualFamily": "retro-bollywood",
+      "eraMood": "late-2000s roots",
+      "atmosphere": "old-cinema-room",
+      "texture": "film-dust",
+      "typography": "vintage Hindi title-card",
+      "motion": "projector-flicker",
+      "palette": [
+        "#8B3E2F",
+        "#D2A65A",
+        "#F3DFC0",
+        "#2D2622"
+      ],
+      "objects": [
+        "film ticket",
+        "printed portrait",
+        "radio",
+        "old calendar"
+      ],
+      "memory": "Older than the internet era, but carried into it through television, CDs, parents, cousins, and school friends.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/9db2dab5ae8d3f8964d453565e935bcb46a0629e"
+    },
+    {
+      "id": 68,
+      "title": "Gulabi",
+      "artist": "Sachin-Jigar, Jigar Saraiya, Priya Saraiya, Jaideep Sahni",
+      "spotify": "https://open.spotify.com/track/22kRCQPyNXWZSQEcDvCmGD",
+      "visualFamily": "desi-pop-collage",
+      "eraMood": "2012–2016",
+      "atmosphere": "rooftop-after-school",
+      "texture": "halftone-paper",
+      "typography": "loud vernacular poster",
+      "motion": "cutout-bob",
+      "palette": [
+        "#D8482B",
+        "#F2B83F",
+        "#287B72",
+        "#F6E8CC"
+      ],
+      "objects": [
+        "plastic sunglasses",
+        "CD",
+        "phone",
+        "backpack"
+      ],
+      "memory": "A loud, colorful memory: friends, jokes, cheap speakers, and a song playing too many times.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/71918acf9d06d88144a5805473c0b869fd1863c4"
+    },
+    {
+      "id": 69,
+      "title": "Mere Sohneya (From \"Kabir Singh\")",
+      "artist": "Sachet Tandon, Parampara Tandon, Sachet-Parampara",
+      "spotify": "https://open.spotify.com/track/2IoZMG3RqiTmsy7Li3zGFg",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "romantic Devanagari headline + tiny chat fragments",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/55ee82159493187662f99ba02a239eb54c6b86f6"
+    },
+    {
+      "id": 70,
+      "title": "Pani Da Rang - Male",
+      "artist": "Ayushmann Khurrana, Rochak Kohli",
+      "spotify": "https://open.spotify.com/track/0bLCiBR9AOtfp98dk7iCL5",
+      "visualFamily": "travel-rooftop",
+      "eraMood": "2008–2018",
+      "atmosphere": "bus-train-window",
+      "texture": "ticket-paper",
+      "typography": "cinematic condensed",
+      "motion": "parallax-scroll",
+      "palette": [
+        "#C96D36",
+        "#D8B66A",
+        "#31566A",
+        "#EFE3C8"
+      ],
+      "objects": [
+        "rail ticket",
+        "backpack",
+        "window reflection",
+        "memory card"
+      ],
+      "memory": "A song that became inseparable from travelling, looking out of a window, or going somewhere.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/39491dbaaab93767664782a95bf3155c19a8ff6a"
+    },
+    {
+      "id": 71,
+      "title": "Chal Ghar Chalen (From \"Malang - Unleash The Madness\") [Mithoon feat. Arijit Singh]",
+      "artist": "Mithoon, Arijit Singh, Sayeed Quadri",
+      "spotify": "https://open.spotify.com/track/2U0BLmYoSESYOdwMxW2yA9",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/cae87fde82f393ec41654617cbb9582a99a63bcf"
+    },
+    {
+      "id": 72,
+      "title": "Khud Ko Tere",
+      "artist": "Mahalakshmi Iyer, Chirantan Bhatt, Shakeel Azmi",
+      "spotify": "https://open.spotify.com/track/1oPSszvaYwj64D8Yi8ixMs",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "oversized Devanagari editorial",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/8cd15cb4ed2562f986b64aec8a762323de4afa48"
+    },
+    {
+      "id": 73,
+      "title": "Bhula Dena",
+      "artist": "Mustafa Zahid, Jeet Gannguli, Sanjay Masoom",
+      "spotify": "https://open.spotify.com/track/0WNCYgCd33LnBnw22WFuq8",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/a56cfda634e097aa5aaed11fe766c9dd5860114c"
+    },
+    {
+      "id": 74,
+      "title": "Aye Khuda",
+      "artist": "Salim Merchant",
+      "spotify": "https://open.spotify.com/track/1vgVsR5rkXGP4NmUcoroJH",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/0d8f0c2c4fe484c33a3a11d3e1d079dcf3ef02ac"
+    },
+    {
+      "id": 75,
+      "title": "Sharabi",
+      "artist": "Raja Hasan, Kumaar, Toshi, Shaarib Toshi",
+      "spotify": "https://open.spotify.com/track/3HYnSpTh4XLnRgZBRrTE8O",
+      "visualFamily": "street-party",
+      "eraMood": "2012–2018",
+      "atmosphere": "wedding-DJ-street",
+      "texture": "screenprint-grain",
+      "typography": "compressed block poster",
+      "motion": "beat-synced cutout collage",
+      "palette": [
+        "#A21F2B",
+        "#F08A24",
+        "#F2D05B",
+        "#211A18"
+      ],
+      "objects": [
+        "speaker",
+        "fairy lights",
+        "bike key",
+        "old MP3 player"
+      ],
+      "memory": "The song belongs to a crowded room, a wedding, a road, or a night that refused to be quiet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/8346542e929073e0cbd05304b6b8ead307d35f8a"
+    },
+    {
+      "id": 76,
+      "title": "Neendein Khul Jaati Hain",
+      "artist": "Meet Bros., Mika Singh, Kanika Kapoor, Shabbir Ahmed",
+      "spotify": "https://open.spotify.com/track/1nwIWnDtkVZJgZHn9qeWHz",
+      "visualFamily": "street-party",
+      "eraMood": "2012–2018",
+      "atmosphere": "wedding-DJ-street",
+      "texture": "screenprint-grain",
+      "typography": "compressed block poster",
+      "motion": "bass-pulse",
+      "palette": [
+        "#A21F2B",
+        "#F08A24",
+        "#F2D05B",
+        "#211A18"
+      ],
+      "objects": [
+        "speaker",
+        "fairy lights",
+        "bike key",
+        "old MP3 player",
+        "glowing notification dot"
+      ],
+      "memory": "The song belongs to a crowded room, a wedding, a road, or a night that refused to be quiet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/374e9bef72e9642fff4ac73ac5f6c65ff0c5c887"
+    },
+    {
+      "id": 77,
+      "title": "Aga Bai",
+      "artist": "Shalmali Kholgade, Monali Thakur, Amit Trivedi, Amitabh Bhattacharya",
+      "spotify": "https://open.spotify.com/track/5IIoQg5A7agXCksmdRLX7i",
+      "visualFamily": "desi-pop-collage",
+      "eraMood": "2012–2016",
+      "atmosphere": "rooftop-after-school",
+      "texture": "halftone-paper",
+      "typography": "loud vernacular poster",
+      "motion": "cutout-bob",
+      "palette": [
+        "#D8482B",
+        "#F2B83F",
+        "#287B72",
+        "#F6E8CC"
+      ],
+      "objects": [
+        "plastic sunglasses",
+        "CD",
+        "phone",
+        "backpack"
+      ],
+      "memory": "A loud, colorful memory: friends, jokes, cheap speakers, and a song playing too many times.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/e7f5531c98c67ae6e8fcf9f5bb8c000b8612a889"
+    },
+    {
+      "id": 78,
+      "title": "Chiggy Wiggy",
+      "artist": "Kylie Minogue, Sonu Nigam, Suzanne, A.R. Rahman, Abbas Tyrewala",
+      "spotify": "https://open.spotify.com/track/4nt1pLbjBHtpHFarYXRHHN",
+      "visualFamily": "desi-pop-collage",
+      "eraMood": "2012–2016",
+      "atmosphere": "rooftop-after-school",
+      "texture": "halftone-paper",
+      "typography": "loud vernacular poster",
+      "motion": "cutout-bob",
+      "palette": [
+        "#D8482B",
+        "#F2B83F",
+        "#287B72",
+        "#F6E8CC"
+      ],
+      "objects": [
+        "plastic sunglasses",
+        "CD",
+        "phone",
+        "backpack"
+      ],
+      "memory": "A loud, colorful memory: friends, jokes, cheap speakers, and a song playing too many times.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/975f843d050532f04180d6dadf8f278b24ac133e"
+    },
+    {
+      "id": 79,
+      "title": "Hua Hain Aaj Pehli Baar",
+      "artist": "Amaal Mallik, Manoj Yadav, Armaan Malik, Palak Muchhal",
+      "spotify": "https://open.spotify.com/track/2ygHwkk6BE4o1YKF2jhrFX",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "oversized Devanagari editorial",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/5578e68123baa731f127175315a5ddd315c8ba5b"
+    },
+    {
+      "id": 80,
+      "title": "Dheere Dheere",
+      "artist": "Yo Yo Honey Singh",
+      "spotify": "https://open.spotify.com/track/4fyR24BKznXBLNkK8LwWla",
+      "visualFamily": "desi-pop-collage",
+      "eraMood": "2012–2016",
+      "atmosphere": "rooftop-after-school",
+      "texture": "halftone-paper",
+      "typography": "loud vernacular poster",
+      "motion": "cutout-bob",
+      "palette": [
+        "#D8482B",
+        "#F2B83F",
+        "#287B72",
+        "#F6E8CC"
+      ],
+      "objects": [
+        "plastic sunglasses",
+        "CD",
+        "phone",
+        "backpack"
+      ],
+      "memory": "A loud, colorful memory: friends, jokes, cheap speakers, and a song playing too many times.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/e47ec2de0ff986fcb9c478f9619880a37bbe987e"
+    },
+    {
+      "id": 81,
+      "title": "O Re Piya",
+      "artist": "Salim–Sulaiman, Rahat Fateh Ali Khan, Jaideep Sahni",
+      "spotify": "https://open.spotify.com/track/7cWnks0lsRtpAi87COOiXK",
+      "visualFamily": "travel-rooftop",
+      "eraMood": "2008–2018",
+      "atmosphere": "bus-train-window",
+      "texture": "ticket-paper",
+      "typography": "cinematic condensed",
+      "motion": "parallax-scroll",
+      "palette": [
+        "#C96D36",
+        "#D8B66A",
+        "#31566A",
+        "#EFE3C8"
+      ],
+      "objects": [
+        "rail ticket",
+        "backpack",
+        "window reflection",
+        "memory card"
+      ],
+      "memory": "A song that became inseparable from travelling, looking out of a window, or going somewhere.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/e762ff2dd19a7b42f2e6fffec8f931b1d2b832c7"
+    },
+    {
+      "id": 82,
+      "title": "Awaara",
+      "artist": "Altamash Faridi, Saim Bhat",
+      "spotify": "https://open.spotify.com/track/2vMDQ0UAjNTUDKy9fn69fM",
+      "visualFamily": "indie-drift",
+      "eraMood": "2014–2018",
+      "atmosphere": "terrace-in-blue-hour",
+      "texture": "cheap-digital-camera",
+      "typography": "minimal lowercase + scribble",
+      "motion": "grain-float",
+      "palette": [
+        "#243244",
+        "#65748A",
+        "#B8A58A",
+        "#E3D8C8"
+      ],
+      "objects": [
+        "terrace wall",
+        "earphones",
+        "phone",
+        "handwritten lyric"
+      ],
+      "memory": "A private discovery: one song, one pair of earphones, and the feeling that nobody else knew it yet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/641a033d908c9e7b2770bad4c5e032bd64dfccab"
+    },
+    {
+      "id": 83,
+      "title": "Main Rahoon Ya Na Rahoon",
+      "artist": "Amaal Mallik, Armaan Malik, Rashmi Virag",
+      "spotify": "https://open.spotify.com/track/6f3ANRNQ8nCiPZ6VqXqq93",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "oversized Devanagari editorial",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/94089142acb23fa52c72dcd9a88bd7892f14249d"
+    },
+    {
+      "id": 84,
+      "title": "Saaiyaan",
+      "artist": "Salim–Sulaiman, Rahat Fateh Ali Khan",
+      "spotify": "https://open.spotify.com/track/4lSs8Q2cYcrEy2aps8MPgx",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/9a16cc27d23722b9891005c3e34c5a8ac32919e2"
+    },
+    {
+      "id": 85,
+      "title": "Tu Jo Hain (From \"Mr. X\")",
+      "artist": "Ankit Tiwari",
+      "spotify": "https://open.spotify.com/track/0RjEjs91p7SpYubEnEanBm",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/13e9f06e459ce840b1f0501a9207a9e0d9875a7d"
+    },
+    {
+      "id": 86,
+      "title": "Yaar Naa Miley (From \"Kick\")",
+      "artist": "Yo Yo Honey Singh, Jasmine Sandlas",
+      "spotify": "https://open.spotify.com/track/0qzuXwxORXTwSsBU2aJGj5",
+      "visualFamily": "street-party",
+      "eraMood": "2012–2018",
+      "atmosphere": "wedding-DJ-street",
+      "texture": "screenprint-grain",
+      "typography": "compressed block poster",
+      "motion": "bass-pulse",
+      "palette": [
+        "#A21F2B",
+        "#F08A24",
+        "#F2D05B",
+        "#211A18"
+      ],
+      "objects": [
+        "speaker",
+        "fairy lights",
+        "bike key",
+        "old MP3 player"
+      ],
+      "memory": "The song belongs to a crowded room, a wedding, a road, or a night that refused to be quiet.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/7a2a611cdc5ee6d2123014e8dba0eb9595558501"
+    },
+    {
+      "id": 87,
+      "title": "Pehli Dafa",
+      "artist": "Atif Aslam, Shiraz Uppal, Shakeel Sohail",
+      "spotify": "https://open.spotify.com/track/4Tkb7zsDmsawB7S5TpKQV1",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "romantic Devanagari headline + tiny chat fragments",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/d09bd63e0ebd6a8b7edd5b4a67c0fbcc0a490f0b"
+    },
+    {
+      "id": 88,
+      "title": "Kyun Main Jaagoon",
+      "artist": "Shafqat Amanat Ali",
+      "spotify": "https://open.spotify.com/track/6wsMVa2M6Ktea2UbnVoMvO",
+      "visualFamily": "domestic-night",
+      "eraMood": "2012–2018",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "ceiling fan",
+        "old phone",
+        "school notebook",
+        "desk lamp",
+        "glowing notification dot"
+      ],
+      "memory": "The kind of song that belonged to late-night scrolling, thinking, and not sleeping.",
+      "audioSrc": "https://p.scdn.co/mp3-preview/beddc92231182aad0589fe472b3cf232b6ef5126"
+    },
+    {
+      "id": 89,
+      "title": "Tum Ho",
+      "artist": "Mohit Chauhan, Suzanne D'Mello",
+      "spotify": "https://open.spotify.com/track/7uNnlVit5qDvfOje0pqICF",
+      "visualFamily": "archival-romance",
+      "eraMood": "2010s romance",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "oversized Devanagari editorial",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "printed photo",
+        "notebook lyric",
+        "rail ticket",
+        "wired earphones"
+      ],
+      "memory": "A song that turns an ordinary room into a memory of one person.",
+      "audioSrc": null
+    },
+    {
+      "id": 90,
+      "title": "Pehli Nazar Mein (From \"Race\")",
+      "artist": "Atif Aslam, Pritam",
+      "spotify": "https://open.spotify.com/track/0JJ4Pq0N2gZ75e8jC8p9n5",
+      "visualFamily": "street-party",
+      "eraMood": "2008",
+      "atmosphere": "wedding-DJ-street",
+      "texture": "screenprint-grain",
+      "typography": "compressed block poster",
+      "motion": "bass-pulse",
+      "palette": [
+        "#A21F2B",
+        "#F08A24",
+        "#F2D05B",
+        "#211A18"
+      ],
+      "objects": [
+        "Nokia N73 Music",
+        "Bluetooth_Transfer.amr",
+        "bike key",
+        "speaker"
+      ],
+      "memory": "Sending songs via Bluetooth outside coaching class. Waiting 3 minutes per MP3.",
+      "audioSrc": null
+    },
+    {
+      "id": 91,
+      "title": "Zara Sa (From \"Jannat\")",
+      "artist": "KK, Pritam",
+      "spotify": "https://open.spotify.com/track/0lEsm1y3oW2Z8L5h3E5z4D",
+      "visualFamily": "archival-romance",
+      "eraMood": "2008",
+      "atmosphere": "old-photo-romance",
+      "texture": "photo-grain",
+      "typography": "oversized Devanagari editorial",
+      "motion": "slow paper drift",
+      "palette": [
+        "#2A1E1A",
+        "#D8B78A",
+        "#A83B2B",
+        "#F1E3C8"
+      ],
+      "objects": [
+        "FM Radio 93.5",
+        "Jannat_Songs.zip",
+        "notebook lyric",
+        "wired earphones"
+      ],
+      "memory": "KK's legendary vocals playing on 93.5 Red FM on late night study sessions.",
+      "audioSrc": null
+    },
+    {
+      "id": 92,
+      "title": "Tum Hi Ho (From \"Aashiqui 2\")",
+      "artist": "Arijit Singh, Mithoon",
+      "spotify": "https://open.spotify.com/track/1g4z8v0B6Z6Yf4vK2b7b5c",
+      "visualFamily": "domestic-night",
+      "eraMood": "2013",
+      "atmosphere": "2am-bedroom",
+      "texture": "aged-paper",
+      "typography": "quiet handwritten serif + Hindi stamp",
+      "motion": "ceiling-fan sway",
+      "palette": [
+        "#171515",
+        "#5B4A3A",
+        "#C69A63",
+        "#E7DCC9"
+      ],
+      "objects": [
+        "Router Blink Light",
+        "FB_Chat_Seen.png",
+        "ceiling fan",
+        "desk lamp"
+      ],
+      "memory": "Room dark except monitor and router light. Staring at Facebook chat window.",
+      "audioSrc": null
+    },
+    {
+      "id": 93,
+      "title": "Iktara (From \"Wake Up Sid\")",
+      "artist": "Kavita Seth, Amit Trivedi, Amitabh Bhattacharya",
+      "spotify": "https://open.spotify.com/track/3j0l4E6XwF8Yf2c8rB5l5d",
+      "visualFamily": "indie-drift",
+      "eraMood": "2009",
+      "atmosphere": "terrace-in-blue-hour",
+      "texture": "cheap-digital-camera",
+      "typography": "minimal lowercase + scribble",
+      "motion": "grain-float",
+      "palette": [
+        "#243244",
+        "#65748A",
+        "#B8A58A",
+        "#E3D8C8"
+      ],
+      "objects": [
+        "School Diary 2009",
+        "Bus_Ticket.pdf",
+        "terrace wall",
+        "handwritten lyric"
+      ],
+      "memory": "Songs that belonged to bus ride home and half-filled school notebooks.",
+      "audioSrc": null
+    }
+  ],
+  "implementationSpec": {
+    "purpose": "Authoritative integration contract for Antigravity. Visual themes must be driven by this database while playback and playlist behavior remain deterministic and separate from visual rendering.",
+    "playlists": {
+      "requiredCount": 5,
+      "customPlaylist": {
+        "id": "time-capsule",
+        "title": "Abhishek + Geenu — Time Capsule",
+        "isCuratedBySite": true
+      },
+      "userPlaylists": [
+        {
+          "id": "37i9dQZF1EJA9QOD8Tyrqq",
+          "title": "Geenu+Abhishek 1"
+        },
+        {
+          "id": "37i9dQZF1EJBj8gUjsRZNi",
+          "title": "Geenu+Abhishek 2"
+        },
+        {
+          "id": "37i9dQZF1EJKV0K6HzwZG1",
+          "title": "Geenu+Abhishek 3"
+        },
+        {
+          "id": "37i9dQZF1EJCHSuqPKpGIg",
+          "title": "Geenu+Abhishek 4"
+        }
+      ],
+      "orphanPlaylistToRemove": "37i9dQZF1EJHvL0BbJ0UiK",
+      "note": "The earlier conversation contained five Spotify playlist URLs, but the latest product requirement explicitly says four user playlists. Treat the first four supplied IDs above as the four intended playlists and remove the fifth orphan ID unless the user later specifies a different mapping."
+    },
+    "playback": {
+      "order": "Sequential track order is mandatory within the selected playlist unless Shuffle is explicitly enabled by the user.",
+      "fullLength": "Never use Spotify preview URLs, fake timers, generated tones, or metadata durations as the primary audio source. They are not full-song playback.",
+      "sourcePolicy": "Use only a legitimate playback mechanism supported by the chosen service/API/embed or local audio files supplied by the user. Do not bypass DRM or extract protected Spotify audio.",
+      "endedEvent": "Advance only from the real media ended event or an equivalent authoritative player-state callback. Do not increment playback time with a synthetic setInterval.",
+      "stateModel": "Keep playlistIndex, trackIndex, isPlaying, currentTime, duration, shuffle, repeat, and sourceState as canonical state. Rendering the visual world must never reset playback state accidentally.",
+      "switching": "When changing tracks manually, stop/detach the previous source before loading the new one. Ignore stale ended/error events from previous sources using a playback generation token.",
+      "autoplay": "Respect browser autoplay policies. A user gesture may initialize playback. Never fake playing state when play() is rejected."
+    },
+    "playerBar": {
+      "requirements": [
+        "play/pause reflects real player state",
+        "previous/next work deterministically",
+        "seek uses the real media duration/currentTime",
+        "elapsed and duration come from the real player",
+        "volume and mute work",
+        "loading/buffering state is visible",
+        "playback errors have a retry/fallback state",
+        "mobile controls remain tappable"
+      ],
+      "antiPatterns": [
+        "synthetic progress timer",
+        "hard-coded duration as truth",
+        "two competing audio sources",
+        "iframe and HTMLAudio both attempting to play simultaneously",
+        "setting iframe src on every render",
+        "calling render() in a way that resets currentTime"
+      ]
+    },
+    "visualIntegration": {
+      "rule": "Track changes trigger a visual transition using the matching database record. Visual rendering may update CSS variables, collage objects, typography, texture, background motion, and memory copy, but must not recreate or reload the audio engine.",
+      "transition": "Animate theme changes with an intentional 600–1200ms editorial transition. Respect prefers-reduced-motion.",
+      "fallback": "If a track has no theme record, inherit from the closest visual family and generate only the missing fields. Never break the player because a visual field is missing."
+    },
+    "contentSafety": "All simulated chats, file names, downloads, forms, and notifications remain local and harmless. No passwords or personal data are collected."
+  }
+}
